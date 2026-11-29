@@ -2,8 +2,8 @@
   "metadata": {
     "channel_name": "Sabiduría y Fortaleza",
     "slogan": "Forjando el Carácter a Través de la Historia y la Filosofía",
-    "total_videos": 303,
-    "published_count": 302,
+    "total_videos": 304,
+    "published_count": 303,
     "categories": [
       "Crecimiento Personal",
       "Documentales 16:9",
@@ -12,9 +12,38 @@
       "Reflexiones Profundas",
       "Sabiduría Histórica & Fe"
     ],
-    "last_updated": "2026-11-28 21:37:42 UTC"
+    "last_updated": "2026-11-29 17:09:25 UTC"
   },
   "videos": [
+    {
+      "id": "short_320",
+      "db_id": 320,
+      "type": "short",
+      "format": "9:16",
+      "title": "Chiyo-ni: El Haiku que Revela la Belleza en lo Efímero #Shorts",
+      "description": "Descubre la historia de Chiyo-ni, la poetisa japonesa del período Edo, cuyo haiku trascendió el tiempo. Aprende cómo encontró la belleza en la simplicidad y la impermanencia de la naturaleza. Un viaje a la filosofía zen a través de sus versos. #Shorts #Sabiduria #Historia #Haiku #Japon #Filosofia #Poesia",
+      "youtube_id": "yH047czan6w",
+      "youtube_url": "https://www.youtube.com/shorts/yH047czan6w",
+      "embed_url": "https://www.youtube-nocookie.com/embed/yH047czan6w",
+      "thumbnail_url": "https://img.youtube.com/vi/yH047czan6w/maxresdefault.jpg",
+      "duration_seconds": 91.4,
+      "duration_formatted": "1:31",
+      "category": "Héroes & Biografías",
+      "tags": [
+        "Shorts",
+        "Sabiduria",
+        "Historia",
+        "Filosofia",
+        "Haiku",
+        "Japon"
+      ],
+      "published": true,
+      "created_at": "2026-11-28",
+      "social": {
+        "tiktok": "https://www.tiktok.com/@leidylaura4783",
+        "facebook": "https://www.facebook.com/1245809785290441/reels/"
+      }
+    },
     {
       "id": "short_319",
       "db_id": 319,
