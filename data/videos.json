@@ -2,8 +2,8 @@
   "metadata": {
     "channel_name": "Sabiduría y Fortaleza",
     "slogan": "Forjando el Carácter a Través de la Historia y la Filosofía",
-    "total_videos": 307,
-    "published_count": 306,
+    "total_videos": 308,
+    "published_count": 307,
     "categories": [
       "Crecimiento Personal",
       "Documentales 16:9",
@@ -12,9 +12,38 @@
       "Reflexiones Profundas",
       "Sabiduría Histórica & Fe"
     ],
-    "last_updated": "2026-12-01 02:10:48 UTC"
+    "last_updated": "2026-12-01 16:11:25 UTC"
   },
   "videos": [
+    {
+      "id": "short_324",
+      "db_id": 324,
+      "type": "short",
+      "format": "9:16",
+      "title": "La Sunamita: Cuando el Corazón Roto Encuentra un Milagro Inesperado #Shorts",
+      "description": "Una madre lo había perdido todo, su esperanza, su alegría. ¿Cómo seguir cuando el silencio es lo único que queda? Descubre la conmovedora historia de la Mujer Sunamita en 2 Reyes 4:8-37. Un relato de lamento, fe y un milagro inesperado que restauró no solo una vida, sino también la esperanza. #Shorts #ReflexionBiblica #SabiduriaYTrascendencia #Fe #Sanacion",
+      "youtube_id": "xnhF4uXJrv0",
+      "youtube_url": "https://www.youtube.com/shorts/xnhF4uXJrv0",
+      "embed_url": "https://www.youtube-nocookie.com/embed/xnhF4uXJrv0",
+      "thumbnail_url": "https://img.youtube.com/vi/xnhF4uXJrv0/maxresdefault.jpg",
+      "duration_seconds": 93.5,
+      "duration_formatted": "1:33",
+      "category": "Sabiduría Histórica & Fe",
+      "tags": [
+        "Shorts",
+        "Reflexion Biblica",
+        "Sabiduria y Trascendencia",
+        "Historias Biblicas",
+        "Fe",
+        "Consuelo"
+      ],
+      "published": true,
+      "created_at": "2026-12-01",
+      "social": {
+        "tiktok": "https://www.tiktok.com/@leidylaura4783",
+        "facebook": "https://www.facebook.com/1245809785290441/reels/"
+      }
+    },
     {
       "id": "short_323",
       "db_id": 323,
