@@ -2,8 +2,8 @@
   "metadata": {
     "channel_name": "Sabiduría y Fortaleza",
     "slogan": "Forjando el Carácter a Través de la Historia y la Filosofía",
-    "total_videos": 310,
-    "published_count": 309,
+    "total_videos": 311,
+    "published_count": 310,
     "categories": [
       "Crecimiento Personal",
       "Documentales 16:9",
@@ -12,9 +12,38 @@
       "Reflexiones Profundas",
       "Sabiduría Histórica & Fe"
     ],
-    "last_updated": "2026-12-02 05:55:46 UTC"
+    "last_updated": "2026-12-02 23:33:58 UTC"
   },
   "videos": [
+    {
+      "id": "short_327",
+      "db_id": 327,
+      "type": "short",
+      "format": "9:16",
+      "title": "Lal Ded: La Sabia que Caminaba Desnuda Buscando la Verdad #Shorts",
+      "description": "Descubre la historia de Lal Ded, la mística del siglo XIV en Cachemira que desafió las normas sociales buscando la verdad interior. Una lección profunda sobre cómo liberarte del juicio externo y encontrar la paz genuina hoy. #Shorts #Sabiduria #Historia #Filosofia",
+      "youtube_id": "ZZdW5cxZRtY",
+      "youtube_url": "https://www.youtube.com/shorts/ZZdW5cxZRtY",
+      "embed_url": "https://www.youtube-nocookie.com/embed/ZZdW5cxZRtY",
+      "thumbnail_url": "https://img.youtube.com/vi/ZZdW5cxZRtY/maxresdefault.jpg",
+      "duration_seconds": 102.2,
+      "duration_formatted": "1:42",
+      "category": "Héroes & Biografías",
+      "tags": [
+        "Shorts",
+        "Sabiduria",
+        "Historia",
+        "Filosofia",
+        "Lal Ded",
+        "Crecimiento Personal"
+      ],
+      "published": true,
+      "created_at": "2026-12-02",
+      "social": {
+        "tiktok": "https://www.tiktok.com/@leidylaura4783",
+        "facebook": "https://www.facebook.com/1245809785290441/reels/"
+      }
+    },
     {
       "id": "short_326",
       "db_id": 326,
