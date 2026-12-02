@@ -2,8 +2,8 @@
   "metadata": {
     "channel_name": "Sabiduría y Fortaleza",
     "slogan": "Forjando el Carácter a Través de la Historia y la Filosofía",
-    "total_videos": 309,
-    "published_count": 308,
+    "total_videos": 310,
+    "published_count": 309,
     "categories": [
       "Crecimiento Personal",
       "Documentales 16:9",
@@ -12,9 +12,38 @@
       "Reflexiones Profundas",
       "Sabiduría Histórica & Fe"
     ],
-    "last_updated": "2026-12-01 20:57:51 UTC"
+    "last_updated": "2026-12-02 05:55:46 UTC"
   },
   "videos": [
+    {
+      "id": "short_326",
+      "db_id": 326,
+      "type": "short",
+      "format": "9:16",
+      "title": "Rut: La Promesa de No Dejarte Solo en Tu Peor Momento #Shorts",
+      "description": "Descubre el profundo significado de la lealtad y el amor incondicional en Rut 1:16-17. Cuando la vida te quita todo y el silencio pesa en el alma, una sola voz dispuesta a quedarse a tu lado puede transformar tu destino para siempre. Una reflexión íntima sobre el consuelo divino en medio del quebranto. #Shorts #ReflexionBiblica #SabiduriaYTrascendencia #Fe #Sanacion",
+      "youtube_id": "AbmfF0gBizU",
+      "youtube_url": "https://www.youtube.com/shorts/AbmfF0gBizU",
+      "embed_url": "https://www.youtube-nocookie.com/embed/AbmfF0gBizU",
+      "thumbnail_url": "https://img.youtube.com/vi/AbmfF0gBizU/maxresdefault.jpg",
+      "duration_seconds": 91.4,
+      "duration_formatted": "1:31",
+      "category": "Sabiduría Histórica & Fe",
+      "tags": [
+        "Shorts",
+        "Reflexion Biblica",
+        "Sabiduria y Trascendencia",
+        "Historias Biblicas",
+        "Fe",
+        "Consuelo"
+      ],
+      "published": true,
+      "created_at": "2026-12-02",
+      "social": {
+        "tiktok": "https://www.tiktok.com/@leidylaura4783",
+        "facebook": "https://www.facebook.com/1245809785290441/reels/"
+      }
+    },
     {
       "id": "short_325",
       "db_id": 325,
