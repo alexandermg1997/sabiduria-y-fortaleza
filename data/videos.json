@@ -2,8 +2,8 @@
   "metadata": {
     "channel_name": "Sabiduría y Fortaleza",
     "slogan": "Forjando el Carácter a Través de la Historia y la Filosofía",
-    "total_videos": 311,
-    "published_count": 310,
+    "total_videos": 312,
+    "published_count": 311,
     "categories": [
       "Crecimiento Personal",
       "Documentales 16:9",
@@ -12,9 +12,38 @@
       "Reflexiones Profundas",
       "Sabiduría Histórica & Fe"
     ],
-    "last_updated": "2026-12-02 23:33:58 UTC"
+    "last_updated": "2026-12-03 14:01:45 UTC"
   },
   "videos": [
+    {
+      "id": "short_328",
+      "db_id": 328,
+      "type": "short",
+      "format": "9:16",
+      "title": "Pedro: El Fuego en la Playa que Borró Su Culpa Más Oscura #Shorts",
+      "description": "Descubre el conmovedor momento en la playa de Galilea donde Jesús restaura a Simón Pedro tras su negación, según Juan 21:15-17. Una profunda reflexión sobre el perdón incondicional, la culpa y la gracia que sana las heridas más oscuras del alma. #Shorts #ReflexionBiblica #SabiduriaYTrascendencia #Fe #Sanacion",
+      "youtube_id": "Gg3AY1JQhoU",
+      "youtube_url": "https://www.youtube.com/shorts/Gg3AY1JQhoU",
+      "embed_url": "https://www.youtube-nocookie.com/embed/Gg3AY1JQhoU",
+      "thumbnail_url": "https://img.youtube.com/vi/Gg3AY1JQhoU/maxresdefault.jpg",
+      "duration_seconds": 108.5,
+      "duration_formatted": "1:48",
+      "category": "Sabiduría Histórica & Fe",
+      "tags": [
+        "Shorts",
+        "Reflexion Biblica",
+        "Sabiduria y Trascendencia",
+        "Historias Biblicas",
+        "Fe",
+        "Consuelo"
+      ],
+      "published": true,
+      "created_at": "2026-12-03",
+      "social": {
+        "tiktok": "https://www.tiktok.com/@leidylaura4783",
+        "facebook": "https://www.facebook.com/1245809785290441/reels/"
+      }
+    },
     {
       "id": "short_327",
       "db_id": 327,
