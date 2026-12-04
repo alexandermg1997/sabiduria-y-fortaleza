@@ -2,8 +2,8 @@
   "metadata": {
     "channel_name": "Sabiduría y Fortaleza",
     "slogan": "Forjando el Carácter a Través de la Historia y la Filosofía",
-    "total_videos": 313,
-    "published_count": 312,
+    "total_videos": 314,
+    "published_count": 313,
     "categories": [
       "Crecimiento Personal",
       "Documentales 16:9",
@@ -12,9 +12,37 @@
       "Reflexiones Profundas",
       "Sabiduría Histórica & Fe"
     ],
-    "last_updated": "2026-12-04 02:54:07 UTC"
+    "last_updated": "2026-12-04 17:25:54 UTC"
   },
   "videos": [
+    {
+      "id": "short_330",
+      "db_id": 330,
+      "type": "short",
+      "format": "9:16",
+      "title": "Avicenna: El Médico que Comprendió que la Paz Mental Cura el Cuerpo #Shorts",
+      "description": "Descubre cómo el gran médico islámico Avicenna curó a un príncipe enfermo utilizando únicamente la psicología y la conexión entre mente y cuerpo. Una profunda lección medieval aplicable a la ansiedad moderna. #Shorts #Sabiduria #Historia #Filosofia",
+      "youtube_id": "xDvFmxlR8eE",
+      "youtube_url": "https://www.youtube.com/shorts/xDvFmxlR8eE",
+      "embed_url": "https://www.youtube-nocookie.com/embed/xDvFmxlR8eE",
+      "thumbnail_url": "https://img.youtube.com/vi/xDvFmxlR8eE/maxresdefault.jpg",
+      "duration_seconds": 115.0,
+      "duration_formatted": "1:54",
+      "category": "Héroes & Biografías",
+      "tags": [
+        "Shorts",
+        "Sabiduria",
+        "Historia",
+        "Filosofia",
+        "Avicenna"
+      ],
+      "published": true,
+      "created_at": "2026-12-04",
+      "social": {
+        "tiktok": "https://www.tiktok.com/@leidylaura4783",
+        "facebook": "https://www.facebook.com/1245809785290441/reels/"
+      }
+    },
     {
       "id": "short_329",
       "db_id": 329,
