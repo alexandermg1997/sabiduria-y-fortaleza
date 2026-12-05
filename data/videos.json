@@ -2,8 +2,8 @@
   "metadata": {
     "channel_name": "Sabiduría y Fortaleza",
     "slogan": "Forjando el Carácter a Través de la Historia y la Filosofía",
-    "total_videos": 315,
-    "published_count": 314,
+    "total_videos": 316,
+    "published_count": 315,
     "categories": [
       "Crecimiento Personal",
       "Documentales 16:9",
@@ -12,9 +12,38 @@
       "Reflexiones Profundas",
       "Sabiduría Histórica & Fe"
     ],
-    "last_updated": "2026-12-05 04:26:21 UTC"
+    "last_updated": "2026-12-05 17:28:38 UTC"
   },
   "videos": [
+    {
+      "id": "short_332",
+      "db_id": 332,
+      "type": "short",
+      "format": "9:16",
+      "title": "José: Cuando el Llanto Rompe Años de Silencio y Rencor #Shorts",
+      "description": "Descubre el emotivo momento en que José se revela ante sus hermanos en Génesis 45:1-15, transformando años de rencor, dolor y silencio en un abrazo de perdón incondicional. Una reflexión profunda sobre cómo la gracia de Dios sana nuestras heridas más profundas. #Shorts #ReflexionBiblica #SabiduriaYTrascendencia #Fe #Sanacion",
+      "youtube_id": "nRKQ-QD4Gy4",
+      "youtube_url": "https://www.youtube.com/shorts/nRKQ-QD4Gy4",
+      "embed_url": "https://www.youtube-nocookie.com/embed/nRKQ-QD4Gy4",
+      "thumbnail_url": "https://img.youtube.com/vi/nRKQ-QD4Gy4/maxresdefault.jpg",
+      "duration_seconds": 108.5,
+      "duration_formatted": "1:48",
+      "category": "Sabiduría Histórica & Fe",
+      "tags": [
+        "Shorts",
+        "Reflexion Biblica",
+        "Sabiduria y Trascendencia",
+        "Historias Biblicas",
+        "Fe",
+        "Consuelo"
+      ],
+      "published": true,
+      "created_at": "2026-12-05",
+      "social": {
+        "tiktok": "https://www.tiktok.com/@leidylaura4783",
+        "facebook": "https://www.facebook.com/1245809785290441/reels/"
+      }
+    },
     {
       "id": "short_331",
       "db_id": 331,
