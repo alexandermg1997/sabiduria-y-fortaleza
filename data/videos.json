@@ -2,8 +2,8 @@
   "metadata": {
     "channel_name": "Sabiduría y Fortaleza",
     "slogan": "Forjando el Carácter a Través de la Historia y la Filosofía",
-    "total_videos": 314,
-    "published_count": 313,
+    "total_videos": 315,
+    "published_count": 314,
     "categories": [
       "Crecimiento Personal",
       "Documentales 16:9",
@@ -12,9 +12,38 @@
       "Reflexiones Profundas",
       "Sabiduría Histórica & Fe"
     ],
-    "last_updated": "2026-12-04 17:25:54 UTC"
+    "last_updated": "2026-12-05 04:26:21 UTC"
   },
   "videos": [
+    {
+      "id": "short_331",
+      "db_id": 331,
+      "type": "short",
+      "format": "9:16",
+      "title": "Sequoyah: El Hombre que Regaló una Voz Escrita a Todo un Pueblo #Shorts",
+      "description": "Descubre cómo Sequoyah logró dotar a la nación Cheroqui de un sistema de escritura único sin saber leer. Una lección profunda sobre perseverancia y legado cultural que puedes aplicar a tu vida hoy. #Shorts #Sabiduria #Historia",
+      "youtube_id": "oE7NKAp2ZWs",
+      "youtube_url": "https://www.youtube.com/shorts/oE7NKAp2ZWs",
+      "embed_url": "https://www.youtube-nocookie.com/embed/oE7NKAp2ZWs",
+      "thumbnail_url": "https://img.youtube.com/vi/oE7NKAp2ZWs/maxresdefault.jpg",
+      "duration_seconds": 101.1,
+      "duration_formatted": "1:41",
+      "category": "Héroes & Biografías",
+      "tags": [
+        "Shorts",
+        "Sabiduria",
+        "Historia",
+        "Filosofia",
+        "Sequoyah",
+        "Cultura"
+      ],
+      "published": true,
+      "created_at": "2026-12-05",
+      "social": {
+        "tiktok": "https://www.tiktok.com/@leidylaura4783",
+        "facebook": "https://www.facebook.com/1245809785290441/reels/"
+      }
+    },
     {
       "id": "short_330",
       "db_id": 330,
