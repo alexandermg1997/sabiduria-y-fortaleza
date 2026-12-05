@@ -2,8 +2,8 @@
   "metadata": {
     "channel_name": "Sabiduría y Fortaleza",
     "slogan": "Forjando el Carácter a Través de la Historia y la Filosofía",
-    "total_videos": 316,
-    "published_count": 315,
+    "total_videos": 317,
+    "published_count": 316,
     "categories": [
       "Crecimiento Personal",
       "Documentales 16:9",
@@ -12,9 +12,38 @@
       "Reflexiones Profundas",
       "Sabiduría Histórica & Fe"
     ],
-    "last_updated": "2026-12-05 17:28:38 UTC"
+    "last_updated": "2026-12-05 22:59:26 UTC"
   },
   "videos": [
+    {
+      "id": "short_333",
+      "db_id": 333,
+      "type": "short",
+      "format": "9:16",
+      "title": "Zheng He: El Almirante de los Siete Mares que Navegó en Paz #Shorts",
+      "description": "Descubre cómo el almirante chino Zheng He lideró expediciones masivas en el siglo XV priorizando el comercio y la diplomacia pacífica sobre la conquista militar. Una lección profunda sobre cómo la verdadera grandeza se mide por nuestra capacidad de conectar y construir puentes, aplicable a tu vida y liderazgo hoy. #Shorts #Sabiduria #Historia #Filosofia",
+      "youtube_id": "TAf4ix1wHhw",
+      "youtube_url": "https://www.youtube.com/shorts/TAf4ix1wHhw",
+      "embed_url": "https://www.youtube-nocookie.com/embed/TAf4ix1wHhw",
+      "thumbnail_url": "https://img.youtube.com/vi/TAf4ix1wHhw/maxresdefault.jpg",
+      "duration_seconds": 99.8,
+      "duration_formatted": "1:39",
+      "category": "Héroes & Biografías",
+      "tags": [
+        "Shorts",
+        "Sabiduria",
+        "Historia",
+        "Filosofia",
+        "Zheng He",
+        "Liderazgo"
+      ],
+      "published": true,
+      "created_at": "2026-12-05",
+      "social": {
+        "tiktok": "https://www.tiktok.com/@leidylaura4783",
+        "facebook": "https://www.facebook.com/1245809785290441/reels/"
+      }
+    },
     {
       "id": "short_332",
       "db_id": 332,
