@@ -2,8 +2,8 @@
   "metadata": {
     "channel_name": "Sabiduría y Fortaleza",
     "slogan": "Forjando el Carácter a Través de la Historia y la Filosofía",
-    "total_videos": 318,
-    "published_count": 317,
+    "total_videos": 319,
+    "published_count": 318,
     "categories": [
       "Crecimiento Personal",
       "Documentales 16:9",
@@ -12,9 +12,38 @@
       "Reflexiones Profundas",
       "Sabiduría Histórica & Fe"
     ],
-    "last_updated": "2026-12-06 23:13:24 UTC"
+    "last_updated": "2026-12-07 04:26:36 UTC"
   },
   "videos": [
+    {
+      "id": "short_335",
+      "db_id": 335,
+      "type": "short",
+      "format": "9:16",
+      "title": "Dashrath Manjhi: El Hombre que Partió una Montaña en Dos con un Martillo #Shorts",
+      "description": "En 1959, en una aldea olvidada de Bihar, India, la esposa de Dashrath Manjhi murió porque una montaña de piedra bloqueaba el camino hacia el hospital más cercano (a 55 km).\n\nDurante 22 años, armado únicamente con un martillo y un cincel, soportó las burlas de su pueblo, el sol abrasador y la lluvia monzónica hasta abrir un paso de 110 metros a través de la roca, reduciendo el viaje de 55 km a solo 15 km para siempre.\n\nNunca subestimes lo que puedes lograr cuando el amor se vuelve constancia. ¿Qué montaña en tu vida estás decidido a atravesar hoy? Cuéntanos en los comentarios.\n\n#SabiduriaYTrascendencia #DashrathManjhi #VoluntadInquebrantable #HistoriasReales #Superacion #Shorts",
+      "youtube_id": "xjfbjLrF8HY",
+      "youtube_url": "https://www.youtube.com/shorts/xjfbjLrF8HY",
+      "embed_url": "https://www.youtube-nocookie.com/embed/xjfbjLrF8HY",
+      "thumbnail_url": "https://img.youtube.com/vi/xjfbjLrF8HY/maxresdefault.jpg",
+      "duration_seconds": 100.6,
+      "duration_formatted": "1:40",
+      "category": "Héroes & Biografías",
+      "tags": [
+        "Dashrath Manjhi",
+        "El hombre de la montaña",
+        "sabiduría y trascendencia",
+        "historias reales inspiradoras",
+        "constancia y disciplina",
+        "superación personal"
+      ],
+      "published": true,
+      "created_at": "2026-12-06",
+      "social": {
+        "tiktok": "https://www.tiktok.com/@leidylaura4783",
+        "facebook": "https://www.facebook.com/1245809785290441/reels/"
+      }
+    },
     {
       "id": "short_334",
       "db_id": 334,
