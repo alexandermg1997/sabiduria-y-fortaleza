@@ -2,8 +2,8 @@
   "metadata": {
     "channel_name": "Sabiduría y Fortaleza",
     "slogan": "Forjando el Carácter a Través de la Historia y la Filosofía",
-    "total_videos": 322,
-    "published_count": 321,
+    "total_videos": 323,
+    "published_count": 322,
     "categories": [
       "Crecimiento Personal",
       "Documentales 16:9",
@@ -12,9 +12,38 @@
       "Reflexiones Profundas",
       "Sabiduría Histórica & Fe"
     ],
-    "last_updated": "2026-12-08 22:12:53 UTC"
+    "last_updated": "2026-12-09 02:41:52 UTC"
   },
   "videos": [
+    {
+      "id": "short_339",
+      "db_id": 339,
+      "type": "short",
+      "format": "9:16",
+      "title": "La Sabiduría del Desierto: El Silencio que Todo lo Sabe #Shorts",
+      "description": "Descubre cómo Miral al-Tahawi, la célebre escritora beduina, transformó el silencio del desierto en una herramienta de sabiduría profunda. Aprende a aplicar esta enseñanza en tu vida diaria para superar la ansiedad moderna y encontrar claridad mental.",
+      "youtube_id": "O0q2Apy6QvA",
+      "youtube_url": "https://www.youtube.com/shorts/O0q2Apy6QvA",
+      "embed_url": "https://www.youtube-nocookie.com/embed/O0q2Apy6QvA",
+      "thumbnail_url": "https://img.youtube.com/vi/O0q2Apy6QvA/maxresdefault.jpg",
+      "duration_seconds": 99.3,
+      "duration_formatted": "1:39",
+      "category": "Héroes & Biografías",
+      "tags": [
+        "Shorts",
+        "Sabiduria",
+        "Historia",
+        "Filosofia",
+        "MiralAlTahawi",
+        "DesarrolloPersonal"
+      ],
+      "published": true,
+      "created_at": "2026-12-08",
+      "social": {
+        "tiktok": "https://www.tiktok.com/@leidylaura4783",
+        "facebook": "https://www.facebook.com/1245809785290441/reels/"
+      }
+    },
     {
       "id": "short_338",
       "db_id": 338,
