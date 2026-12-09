@@ -2,8 +2,8 @@
   "metadata": {
     "channel_name": "Sabiduría y Fortaleza",
     "slogan": "Forjando el Carácter a Través de la Historia y la Filosofía",
-    "total_videos": 323,
-    "published_count": 322,
+    "total_videos": 324,
+    "published_count": 323,
     "categories": [
       "Crecimiento Personal",
       "Documentales 16:9",
@@ -12,9 +12,38 @@
       "Reflexiones Profundas",
       "Sabiduría Histórica & Fe"
     ],
-    "last_updated": "2026-12-09 02:41:52 UTC"
+    "last_updated": "2026-12-09 15:06:03 UTC"
   },
   "videos": [
+    {
+      "id": "short_340",
+      "db_id": 340,
+      "type": "short",
+      "format": "9:16",
+      "title": "El Toque Silencioso: La Mujer que Solo Quería Sanar en Secreto #Shorts",
+      "description": "Descubre el profundo significado detrás del relato de Marcos 5:25-34 sobre la mujer que tocó el manto de Jesús en secreto. Una emotiva reflexión sobre la invisibilidad del dolor humano, la gracia que restaura y la certeza de que Dios siempre detiene su camino para mirarte a los ojos. #Shorts #ReflexionBiblica #SabiduriaYTrascendencia #Fe #Sanacion",
+      "youtube_id": "kYr0lvIcUIk",
+      "youtube_url": "https://www.youtube.com/shorts/kYr0lvIcUIk",
+      "embed_url": "https://www.youtube-nocookie.com/embed/kYr0lvIcUIk",
+      "thumbnail_url": "https://img.youtube.com/vi/kYr0lvIcUIk/maxresdefault.jpg",
+      "duration_seconds": 104.7,
+      "duration_formatted": "1:44",
+      "category": "Sabiduría Histórica & Fe",
+      "tags": [
+        "Shorts",
+        "Reflexion Biblica",
+        "Sabiduria y Trascendencia",
+        "Historias Biblicas",
+        "Fe",
+        "Consuelo"
+      ],
+      "published": true,
+      "created_at": "2026-12-09",
+      "social": {
+        "tiktok": "https://www.tiktok.com/@leidylaura4783",
+        "facebook": "https://www.facebook.com/1245809785290441/reels/"
+      }
+    },
     {
       "id": "short_339",
       "db_id": 339,
