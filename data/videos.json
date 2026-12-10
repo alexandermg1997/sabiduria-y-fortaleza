@@ -2,8 +2,8 @@
   "metadata": {
     "channel_name": "Sabiduría y Fortaleza",
     "slogan": "Forjando el Carácter a Través de la Historia y la Filosofía",
-    "total_videos": 325,
-    "published_count": 324,
+    "total_videos": 326,
+    "published_count": 325,
     "categories": [
       "Crecimiento Personal",
       "Documentales 16:9",
@@ -12,9 +12,38 @@
       "Reflexiones Profundas",
       "Sabiduría Histórica & Fe"
     ],
-    "last_updated": "2026-12-10 03:22:59 UTC"
+    "last_updated": "2026-12-10 14:03:23 UTC"
   },
   "videos": [
+    {
+      "id": "short_342",
+      "db_id": 342,
+      "type": "short",
+      "format": "9:16",
+      "title": "María Magdalena: Cuando una Sola Palabra Sana el Dolor del Duelo #Shorts",
+      "description": "Descubre cómo un solo instante de encuentro con Jesús en el huerto transformó el dolor de María Magdalena en esperanza eterna (Juan 20:15-16). Una reflexión profunda sobre cómo Dios conoce tu nombre y sana tus duelos más silenciosos. #Shorts #ReflexionBiblica #SabiduriaYTrascendencia #Fe #Sanacion",
+      "youtube_id": "IFpmIIpbn_4",
+      "youtube_url": "https://www.youtube.com/shorts/IFpmIIpbn_4",
+      "embed_url": "https://www.youtube-nocookie.com/embed/IFpmIIpbn_4",
+      "thumbnail_url": "https://img.youtube.com/vi/IFpmIIpbn_4/maxresdefault.jpg",
+      "duration_seconds": 111.4,
+      "duration_formatted": "1:51",
+      "category": "Sabiduría Histórica & Fe",
+      "tags": [
+        "Shorts",
+        "Reflexion Biblica",
+        "Sabiduria y Trascendencia",
+        "Historias Biblicas",
+        "Fe",
+        "Consuelo"
+      ],
+      "published": true,
+      "created_at": "2026-12-10",
+      "social": {
+        "tiktok": "https://www.tiktok.com/@leidylaura4783",
+        "facebook": "https://www.facebook.com/1245809785290441/reels/"
+      }
+    },
     {
       "id": "short_341",
       "db_id": 341,
