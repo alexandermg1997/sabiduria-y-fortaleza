@@ -2,8 +2,8 @@
   "metadata": {
     "channel_name": "Sabiduría y Fortaleza",
     "slogan": "Forjando el Carácter a Través de la Historia y la Filosofía",
-    "total_videos": 324,
-    "published_count": 323,
+    "total_videos": 325,
+    "published_count": 324,
     "categories": [
       "Crecimiento Personal",
       "Documentales 16:9",
@@ -12,9 +12,38 @@
       "Reflexiones Profundas",
       "Sabiduría Histórica & Fe"
     ],
-    "last_updated": "2026-12-09 15:06:03 UTC"
+    "last_updated": "2026-12-10 03:22:59 UTC"
   },
   "videos": [
+    {
+      "id": "short_341",
+      "db_id": 341,
+      "type": "short",
+      "format": "9:16",
+      "title": "Upendra Nath: El Editor que Curó la Pobreza con Libros #Shorts",
+      "description": "Descubre cómo Upendra Nath Mukhopadhyay transformó la industria editorial en la Bengala de principios del siglo XX, priorizando el conocimiento accesible sobre el lucro rápido. Una lección profunda sobre cómo compartir valor real en lugar de acumular riqueza material. #Shorts #Sabiduria #Historia #Filosofia",
+      "youtube_id": "JLzbz4gE4aI",
+      "youtube_url": "https://www.youtube.com/shorts/JLzbz4gE4aI",
+      "embed_url": "https://www.youtube-nocookie.com/embed/JLzbz4gE4aI",
+      "thumbnail_url": "https://img.youtube.com/vi/JLzbz4gE4aI/maxresdefault.jpg",
+      "duration_seconds": 105.2,
+      "duration_formatted": "1:45",
+      "category": "Héroes & Biografías",
+      "tags": [
+        "Shorts",
+        "Sabiduria",
+        "Historia",
+        "Filosofia",
+        "UpendraNath",
+        "Educacion"
+      ],
+      "published": true,
+      "created_at": "2026-12-10",
+      "social": {
+        "tiktok": "https://www.tiktok.com/@leidylaura4783",
+        "facebook": "https://www.facebook.com/1245809785290441/reels/"
+      }
+    },
     {
       "id": "short_340",
       "db_id": 340,
