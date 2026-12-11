@@ -2,8 +2,8 @@
   "metadata": {
     "channel_name": "Sabiduría y Fortaleza",
     "slogan": "Forjando el Carácter a Través de la Historia y la Filosofía",
-    "total_videos": 326,
-    "published_count": 325,
+    "total_videos": 327,
+    "published_count": 326,
     "categories": [
       "Crecimiento Personal",
       "Documentales 16:9",
@@ -12,9 +12,38 @@
       "Reflexiones Profundas",
       "Sabiduría Histórica & Fe"
     ],
-    "last_updated": "2026-12-10 14:03:23 UTC"
+    "last_updated": "2026-12-11 18:02:50 UTC"
   },
   "videos": [
+    {
+      "id": "short_343",
+      "db_id": 343,
+      "type": "short",
+      "format": "9:16",
+      "title": "Oseas: El Perdón que Paga el Precio de Tu Libertad #Shorts",
+      "description": "Descubre cómo el amor incondicional de Oseas (Oseas 3:1-5) refleja el perdón divino que paga el precio de nuestra libertad. Una historia profunda sobre la sanación emocional, el valor propio y la gracia que nos rescata cuando nos sentimos indignos de ser amados. #Shorts #ReflexionBiblica #SabiduriaYTrascendencia #Fe #Sanacion",
+      "youtube_id": "MJkhQvlVHLk",
+      "youtube_url": "https://www.youtube.com/shorts/MJkhQvlVHLk",
+      "embed_url": "https://www.youtube-nocookie.com/embed/MJkhQvlVHLk",
+      "thumbnail_url": "https://img.youtube.com/vi/MJkhQvlVHLk/maxresdefault.jpg",
+      "duration_seconds": 105.7,
+      "duration_formatted": "1:45",
+      "category": "Sabiduría Histórica & Fe",
+      "tags": [
+        "Shorts",
+        "Reflexion Biblica",
+        "Sabiduria y Trascendencia",
+        "Historias Biblicas",
+        "Fe",
+        "Consuelo"
+      ],
+      "published": true,
+      "created_at": "2026-12-11",
+      "social": {
+        "tiktok": "https://www.tiktok.com/@leidylaura4783",
+        "facebook": "https://www.facebook.com/1245809785290441/reels/"
+      }
+    },
     {
       "id": "short_342",
       "db_id": 342,
