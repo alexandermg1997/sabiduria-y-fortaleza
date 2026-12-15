@@ -2,8 +2,8 @@
   "metadata": {
     "channel_name": "Sabiduría y Fortaleza",
     "slogan": "Forjando el Carácter a Través de la Historia y la Filosofía",
-    "total_videos": 329,
-    "published_count": 328,
+    "total_videos": 331,
+    "published_count": 329,
     "categories": [
       "Crecimiento Personal",
       "Documentales 16:9",
@@ -12,9 +12,67 @@
       "Reflexiones Profundas",
       "Sabiduría Histórica & Fe"
     ],
-    "last_updated": "2026-12-14 03:50:51 UTC"
+    "last_updated": "2026-12-15 19:18:56 UTC"
   },
   "videos": [
+    {
+      "id": "short_347",
+      "db_id": 347,
+      "type": "short",
+      "format": "9:16",
+      "title": "Agar en el Desierto: Cuando Dios Escucha el Llanto Oculto #Shorts",
+      "description": "Agar se queda sin agua en el desierto de Beerseba y teme por su hijo. En Génesis 21, Dios escucha al muchacho. Una reflexión para quienes sienten que nadie oye su llanto. #Shorts #Agar #ReflexiónBíblica",
+      "youtube_id": "",
+      "youtube_url": "https://www.youtube.com",
+      "embed_url": "",
+      "thumbnail_url": "assets/banner.jpg",
+      "duration_seconds": 79.7,
+      "duration_formatted": "1:19",
+      "category": "Sabiduría Histórica & Fe",
+      "tags": [
+        "Agar",
+        "Génesis 21",
+        "Beerseba",
+        "Historias bíblicas",
+        "Fe",
+        "Esperanza"
+      ],
+      "published": false,
+      "created_at": "2026-12-14",
+      "social": {
+        "tiktok": "",
+        "facebook": ""
+      }
+    },
+    {
+      "id": "short_346",
+      "db_id": 346,
+      "type": "short",
+      "format": "9:16",
+      "title": "Wu Zetian: El Poder del Silencio ante el Caos #Shorts",
+      "description": "En la corte imperial china, Wu Zetian tuvo que elegir cuándo hablar y cuándo esperar. Una reflexión sobre el valor de hacer una pausa antes de responder bajo presión. #Shorts #WuZetian #Historia",
+      "youtube_id": "QRCcaWfQTVI",
+      "youtube_url": "https://www.youtube.com/shorts/QRCcaWfQTVI",
+      "embed_url": "https://www.youtube-nocookie.com/embed/QRCcaWfQTVI",
+      "thumbnail_url": "https://img.youtube.com/vi/QRCcaWfQTVI/maxresdefault.jpg",
+      "duration_seconds": 91.7,
+      "duration_formatted": "1:31",
+      "category": "Estoicismo & Templanza",
+      "tags": [
+        "Wu Zetian",
+        "Historia de China",
+        "Dinastía Tang",
+        "Liderazgo",
+        "Sabiduría",
+        "Autocontrol"
+      ],
+      "published": true,
+      "created_at": "2026-12-14",
+      "social": {
+        "tiktok": "https://www.tiktok.com/@leidylaura4783",
+        "facebook": "https://www.facebook.com/1245809785290441/reels/"
+      }
+    },
     {
       "id": "short_345",
       "db_id": 345,
