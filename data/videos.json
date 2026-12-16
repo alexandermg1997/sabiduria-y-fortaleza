@@ -3,7 +3,7 @@
     "channel_name": "Sabiduría y Fortaleza",
     "slogan": "Forjando el Carácter a Través de la Historia y la Filosofía",
     "total_videos": 331,
-    "published_count": 329,
+    "published_count": 330,
     "categories": [
       "Crecimiento Personal",
       "Documentales 16:9",
@@ -12,7 +12,7 @@
       "Reflexiones Profundas",
       "Sabiduría Histórica & Fe"
     ],
-    "last_updated": "2026-12-15 19:18:56 UTC"
+    "last_updated": "2026-12-16 02:16:50 UTC"
   },
   "videos": [
     {
@@ -22,10 +22,10 @@
       "format": "9:16",
       "title": "Agar en el Desierto: Cuando Dios Escucha el Llanto Oculto #Shorts",
       "description": "Agar se queda sin agua en el desierto de Beerseba y teme por su hijo. En Génesis 21, Dios escucha al muchacho. Una reflexión para quienes sienten que nadie oye su llanto. #Shorts #Agar #ReflexiónBíblica",
-      "youtube_id": "",
-      "youtube_url": "https://www.youtube.com",
-      "embed_url": "",
-      "thumbnail_url": "assets/banner.jpg",
+      "youtube_id": "fB_cNmHeMME",
+      "youtube_url": "https://www.youtube.com/shorts/fB_cNmHeMME",
+      "embed_url": "https://www.youtube-nocookie.com/embed/fB_cNmHeMME",
+      "thumbnail_url": "https://img.youtube.com/vi/fB_cNmHeMME/maxresdefault.jpg",
       "duration_seconds": 79.7,
       "duration_formatted": "1:19",
       "category": "Sabiduría Histórica & Fe",
@@ -37,11 +37,11 @@
         "Fe",
         "Esperanza"
       ],
-      "published": false,
+      "published": true,
       "created_at": "2026-12-14",
       "social": {
-        "tiktok": "",
-        "facebook": ""
+        "tiktok": "https://www.tiktok.com/@leidylaura4783",
+        "facebook": "https://www.facebook.com/1245809785290441/reels/"
       }
     },
     {
