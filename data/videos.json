@@ -2,8 +2,8 @@
   "metadata": {
     "channel_name": "Sabiduría y Fortaleza",
     "slogan": "Forjando el Carácter a Través de la Historia y la Filosofía",
-    "total_videos": 333,
-    "published_count": 332,
+    "total_videos": 334,
+    "published_count": 333,
     "categories": [
       "Crecimiento Personal",
       "Documentales 16:9",
@@ -12,9 +12,38 @@
       "Reflexiones Profundas",
       "Sabiduría Histórica & Fe"
     ],
-    "last_updated": "2026-12-18 03:11:40 UTC"
+    "last_updated": "2026-12-18 19:26:29 UTC"
   },
   "videos": [
+    {
+      "id": "short_350",
+      "db_id": 350,
+      "type": "short",
+      "format": "9:16",
+      "title": "Rachel Carson: La Voz Silenciosa que Despertó al Planeta #Shorts",
+      "description": "De un olmo a una lombriz y de ahí a un petirrojo. Rachel Carson contó en Primavera silenciosa cómo el DDT llegaba a aves que nadie había intentado fumigar. #RachelCarson #Shorts",
+      "youtube_id": "RxKpCD3dr0w",
+      "youtube_url": "https://www.youtube.com/shorts/RxKpCD3dr0w",
+      "embed_url": "https://www.youtube-nocookie.com/embed/RxKpCD3dr0w",
+      "thumbnail_url": "https://img.youtube.com/vi/RxKpCD3dr0w/maxresdefault.jpg",
+      "duration_seconds": 99.1,
+      "duration_formatted": "1:39",
+      "category": "Héroes & Biografías",
+      "tags": [
+        "RachelCarson",
+        "Historia",
+        "Ciencia",
+        "Ecologia",
+        "Shorts",
+        "Legado"
+      ],
+      "published": true,
+      "created_at": "2026-12-18",
+      "social": {
+        "tiktok": "https://www.tiktok.com/@leidylaura4783",
+        "facebook": "https://www.facebook.com/1245809785290441/reels/"
+      }
+    },
     {
       "id": "short_349",
       "db_id": 349,
