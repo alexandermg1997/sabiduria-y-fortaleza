@@ -2,8 +2,8 @@
   "metadata": {
     "channel_name": "Sabiduría y Fortaleza",
     "slogan": "Forjando el Carácter a Través de la Historia y la Filosofía",
-    "total_videos": 332,
-    "published_count": 331,
+    "total_videos": 333,
+    "published_count": 332,
     "categories": [
       "Crecimiento Personal",
       "Documentales 16:9",
@@ -12,9 +12,38 @@
       "Reflexiones Profundas",
       "Sabiduría Histórica & Fe"
     ],
-    "last_updated": "2026-12-17 02:48:55 UTC"
+    "last_updated": "2026-12-18 03:11:40 UTC"
   },
   "videos": [
+    {
+      "id": "short_349",
+      "db_id": 349,
+      "type": "short",
+      "format": "9:16",
+      "title": "Betesda: Cuando el Cansancio de Esperar se Encuentra con la Gracia #Shorts",
+      "description": "Relato cinematográfico sobre la curación del paralítico en el estanque de Betesda, explorando la espera, la soledad y la intervención divina en el momento de mayor agotamiento.",
+      "youtube_id": "aiMqMJb6pBE",
+      "youtube_url": "https://www.youtube.com/shorts/aiMqMJb6pBE",
+      "embed_url": "https://www.youtube-nocookie.com/embed/aiMqMJb6pBE",
+      "thumbnail_url": "https://img.youtube.com/vi/aiMqMJb6pBE/maxresdefault.jpg",
+      "duration_seconds": 90.9,
+      "duration_formatted": "1:30",
+      "category": "Sabiduría Histórica & Fe",
+      "tags": [
+        "Betesda",
+        "milagro bíblico",
+        "esperanza",
+        "Juan 5",
+        "sabiduría",
+        "trascendencia"
+      ],
+      "published": true,
+      "created_at": "2026-12-18",
+      "social": {
+        "tiktok": "https://www.tiktok.com/@leidylaura4783",
+        "facebook": "https://www.facebook.com/1245809785290441/reels/"
+      }
+    },
     {
       "id": "short_348",
       "db_id": 348,
