@@ -2,8 +2,8 @@
   "metadata": {
     "channel_name": "Sabiduría y Fortaleza",
     "slogan": "Forjando el Carácter a Través de la Historia y la Filosofía",
-    "total_videos": 338,
-    "published_count": 337,
+    "total_videos": 339,
+    "published_count": 338,
     "categories": [
       "Crecimiento Personal",
       "Documentales 16:9",
@@ -12,9 +12,38 @@
       "Reflexiones Profundas",
       "Sabiduría Histórica & Fe"
     ],
-    "last_updated": "2026-12-21 14:11:54 UTC"
+    "last_updated": "2026-12-22 03:37:57 UTC"
   },
   "videos": [
+    {
+      "id": "short_355",
+      "db_id": 355,
+      "type": "short",
+      "format": "9:16",
+      "title": "Rita Levi-Montalcini: La Mente que floreció en la adversidad #Shorts",
+      "description": "Descubre cómo Rita Levi-Montalcini desafió la adversidad en la Italia de 1942 para transformar un dormitorio en un laboratorio pionero de neurobiología.",
+      "youtube_id": "BTbKPBodlZM",
+      "youtube_url": "https://www.youtube.com/shorts/BTbKPBodlZM",
+      "embed_url": "https://www.youtube-nocookie.com/embed/BTbKPBodlZM",
+      "thumbnail_url": "https://img.youtube.com/vi/BTbKPBodlZM/maxresdefault.jpg",
+      "duration_seconds": 119.2,
+      "duration_formatted": "1:59",
+      "category": "Estoicismo & Templanza",
+      "tags": [
+        "RitaLeviMontalcini",
+        "Ciencia",
+        "Historia",
+        "Resiliencia",
+        "Neurobiologia",
+        "Shorts"
+      ],
+      "published": true,
+      "created_at": "2026-12-22",
+      "social": {
+        "tiktok": "https://www.tiktok.com/@leidylaura4783",
+        "facebook": "https://www.facebook.com/1245809785290441/reels/"
+      }
+    },
     {
       "id": "short_354",
       "db_id": 354,
