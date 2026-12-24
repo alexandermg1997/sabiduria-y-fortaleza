@@ -2,8 +2,8 @@
   "metadata": {
     "channel_name": "Sabiduría y Fortaleza",
     "slogan": "Forjando el Carácter a Través de la Historia y la Filosofía",
-    "total_videos": 341,
-    "published_count": 340,
+    "total_videos": 342,
+    "published_count": 341,
     "categories": [
       "Crecimiento Personal",
       "Documentales 16:9",
@@ -12,9 +12,38 @@
       "Reflexiones Profundas",
       "Sabiduría Histórica & Fe"
     ],
-    "last_updated": "2026-12-23 02:43:45 UTC"
+    "last_updated": "2026-12-24 00:24:01 UTC"
   },
   "videos": [
+    {
+      "id": "short_358",
+      "db_id": 358,
+      "type": "short",
+      "format": "9:16",
+      "title": "Eunice Foote: Lo que Dos Cilindros al Sol Revelaron #Shorts",
+      "description": "Una crónica histórica sobre Eunice Newton Foote y su experimento pionero de 1856 que reveló las propiedades térmicas del dióxido de carbono.",
+      "youtube_id": "CRmFWaa-Sk4",
+      "youtube_url": "https://www.youtube.com/shorts/CRmFWaa-Sk4",
+      "embed_url": "https://www.youtube-nocookie.com/embed/CRmFWaa-Sk4",
+      "thumbnail_url": "https://img.youtube.com/vi/CRmFWaa-Sk4/maxresdefault.jpg",
+      "duration_seconds": 90.1,
+      "duration_formatted": "1:30",
+      "category": "Héroes & Biografías",
+      "tags": [
+        "EuniceFoote",
+        "HistoriaDeLaCiencia",
+        "MujeresEnCiencia",
+        "Climatología",
+        "SigloXIX",
+        "Experimentos"
+      ],
+      "published": true,
+      "created_at": "2026-12-23",
+      "social": {
+        "tiktok": "https://www.tiktok.com/@leidylaura4783",
+        "facebook": "https://www.facebook.com/1245809785290441/reels/"
+      }
+    },
     {
       "id": "short_357",
       "db_id": 357,
