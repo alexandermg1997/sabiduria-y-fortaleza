@@ -2,8 +2,8 @@
   "metadata": {
     "channel_name": "Sabiduría y Fortaleza",
     "slogan": "Forjando el Carácter a Través de la Historia y la Filosofía",
-    "total_videos": 342,
-    "published_count": 341,
+    "total_videos": 343,
+    "published_count": 342,
     "categories": [
       "Crecimiento Personal",
       "Documentales 16:9",
@@ -12,9 +12,38 @@
       "Reflexiones Profundas",
       "Sabiduría Histórica & Fe"
     ],
-    "last_updated": "2026-12-24 00:24:01 UTC"
+    "last_updated": "2026-12-24 03:55:20 UTC"
   },
   "videos": [
+    {
+      "id": "short_359",
+      "db_id": 359,
+      "type": "short",
+      "format": "9:16",
+      "title": "La noche en que Séneca supo que moriría (y qué escribió) #Shorts",
+      "description": "La noche en que Séneca supo que Nerón había ordenado su muerte, no huyó: se sentó a escribir.\n\nHabía sido el hombre más rico de Roma y consejero del emperador, y lo perdió todo en un día. Aun así dejó una de las reflexiones más poderosas del estoicismo:\n\n\"No es que tengamos poco tiempo, es que perdemos mucho. La vida es larga si sabes usarla.\"\n\nDos mil años después, su pregunta sigue viva: ¿estás viviendo tu tiempo o solo lo estás gastando?\n\n#Estoicismo #Seneca #Sabiduria #Filosofia #Reflexion",
+      "youtube_id": "SFcHL4yrvqM",
+      "youtube_url": "https://www.youtube.com/shorts/SFcHL4yrvqM",
+      "embed_url": "https://www.youtube-nocookie.com/embed/SFcHL4yrvqM",
+      "thumbnail_url": "https://img.youtube.com/vi/SFcHL4yrvqM/maxresdefault.jpg",
+      "duration_seconds": 35.6,
+      "duration_formatted": "0:35",
+      "category": "Estoicismo & Templanza",
+      "tags": [
+        "seneca",
+        "estoicismo",
+        "filosofia",
+        "sabiduria",
+        "roma",
+        "neron"
+      ],
+      "published": true,
+      "created_at": "2026-12-24",
+      "social": {
+        "tiktok": "https://www.tiktok.com/@leidylaura4783",
+        "facebook": "https://www.facebook.com/1245809785290441/reels/"
+      }
+    },
     {
       "id": "short_358",
       "db_id": 358,
