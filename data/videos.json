@@ -2,8 +2,8 @@
   "metadata": {
     "channel_name": "Sabiduría y Fortaleza",
     "slogan": "Forjando el Carácter a Través de la Historia y la Filosofía",
-    "total_videos": 344,
-    "published_count": 343,
+    "total_videos": 345,
+    "published_count": 344,
     "categories": [
       "Crecimiento Personal",
       "Documentales 16:9",
@@ -12,9 +12,38 @@
       "Reflexiones Profundas",
       "Sabiduría Histórica & Fe"
     ],
-    "last_updated": "2026-12-25 01:36:19 UTC"
+    "last_updated": "2026-12-25 19:19:30 UTC"
   },
   "videos": [
+    {
+      "id": "short_361",
+      "db_id": 361,
+      "type": "short",
+      "format": "9:16",
+      "title": "El Rey de Reyes No Nació en un Palacio #Shorts",
+      "description": "El Rey de reyes no nació en un palacio. Nació en un pesebre, entre animales, en la aldea más pequeña de Judá.\n\nMientras los poderosos de Jerusalén ni se enteraron, unos pastores humildes fueron los primeros en verlo, y una estrella guió a sabios de tierras lejanas hasta aquella cuna de paja.\n\nAsí obra Dios: no empieza con los grandes, empieza con los que nadie mira. Quizás tu comienzo pequeño no es un error; es exactamente así como empiezan las grandes historias.\n\n¿Qué etapa humilde de tu vida hoy entiendes que te estaba preparando para algo mayor? Déjanos tu reflexión en los comentarios.\n\n#Shorts #Navidad #ReflexionBiblica #SabiduriaYTrascendencia #Fe #Humildad #Esperanza #Belen",
+      "youtube_id": "CwSYxQvqPtA",
+      "youtube_url": "https://www.youtube.com/shorts/CwSYxQvqPtA",
+      "embed_url": "https://www.youtube-nocookie.com/embed/CwSYxQvqPtA",
+      "thumbnail_url": "https://img.youtube.com/vi/CwSYxQvqPtA/maxresdefault.jpg",
+      "duration_seconds": 34.6,
+      "duration_formatted": "0:34",
+      "category": "Sabiduría Histórica & Fe",
+      "tags": [
+        "Shorts",
+        "Navidad",
+        "Reflexion Biblica",
+        "Sabiduria y Trascendencia",
+        "Fe",
+        "Humildad"
+      ],
+      "published": true,
+      "created_at": "2026-12-25",
+      "social": {
+        "tiktok": "https://www.tiktok.com/@leidylaura4783",
+        "facebook": "https://www.facebook.com/1245809785290441/reels/"
+      }
+    },
     {
       "id": "short_360",
       "db_id": 360,
