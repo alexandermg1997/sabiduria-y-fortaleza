@@ -2,8 +2,8 @@
   "metadata": {
     "channel_name": "Sabiduría y Fortaleza",
     "slogan": "Forjando el Carácter a Través de la Historia y la Filosofía",
-    "total_videos": 345,
-    "published_count": 344,
+    "total_videos": 346,
+    "published_count": 345,
     "categories": [
       "Crecimiento Personal",
       "Documentales 16:9",
@@ -12,9 +12,38 @@
       "Reflexiones Profundas",
       "Sabiduría Histórica & Fe"
     ],
-    "last_updated": "2026-12-25 19:19:30 UTC"
+    "last_updated": "2026-12-26 18:36:51 UTC"
   },
   "videos": [
+    {
+      "id": "short_362",
+      "db_id": 362,
+      "type": "short",
+      "format": "9:16",
+      "title": "Gail Halvorsen: Los Pañuelos que Llevaron Esperanza al Invierno de Berlín #Shorts",
+      "description": "Short histórico sobre Gail Halvorsen y la Operación Little Vittles en el invierno de Berlín de 1948.",
+      "youtube_id": "0BFS6cL0r4I",
+      "youtube_url": "https://www.youtube.com/shorts/0BFS6cL0r4I",
+      "embed_url": "https://www.youtube-nocookie.com/embed/0BFS6cL0r4I",
+      "thumbnail_url": "https://img.youtube.com/vi/0BFS6cL0r4I/maxresdefault.jpg",
+      "duration_seconds": 101.6,
+      "duration_formatted": "1:41",
+      "category": "Héroes & Biografías",
+      "tags": [
+        "Gail Halvorsen",
+        "Berlin Airlift",
+        "Historia",
+        "Empathy",
+        "Winter 1948",
+        "Documentary"
+      ],
+      "published": true,
+      "created_at": "2026-12-25",
+      "social": {
+        "tiktok": "https://www.tiktok.com/@leidylaura4783",
+        "facebook": "https://www.facebook.com/1245809785290441/reels/"
+      }
+    },
     {
       "id": "short_361",
       "db_id": 361,
