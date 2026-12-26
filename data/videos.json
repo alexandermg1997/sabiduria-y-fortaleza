@@ -2,8 +2,8 @@
   "metadata": {
     "channel_name": "Sabiduría y Fortaleza",
     "slogan": "Forjando el Carácter a Través de la Historia y la Filosofía",
-    "total_videos": 346,
-    "published_count": 345,
+    "total_videos": 347,
+    "published_count": 346,
     "categories": [
       "Crecimiento Personal",
       "Documentales 16:9",
@@ -12,9 +12,38 @@
       "Reflexiones Profundas",
       "Sabiduría Histórica & Fe"
     ],
-    "last_updated": "2026-12-26 18:36:51 UTC"
+    "last_updated": "2026-12-26 19:41:49 UTC"
   },
   "videos": [
+    {
+      "id": "short_363",
+      "db_id": 363,
+      "type": "short",
+      "format": "9:16",
+      "title": "Charles Dickens: Las Seis Semanas en la Niebla que Cambiaron la Navidad #Shorts",
+      "description": "Charles Dickens y su proceso creativo en el Londres victoriano de 1843.",
+      "youtube_id": "a-qtFgaCFr0",
+      "youtube_url": "https://www.youtube.com/shorts/a-qtFgaCFr0",
+      "embed_url": "https://www.youtube-nocookie.com/embed/a-qtFgaCFr0",
+      "thumbnail_url": "https://img.youtube.com/vi/a-qtFgaCFr0/maxresdefault.jpg",
+      "duration_seconds": 90.9,
+      "duration_formatted": "1:30",
+      "category": "Héroes & Biografías",
+      "tags": [
+        "CharlesDickens",
+        "Historia",
+        "Navidad",
+        "Londres",
+        "Literatura",
+        "Reflexión"
+      ],
+      "published": true,
+      "created_at": "2026-12-26",
+      "social": {
+        "tiktok": "https://www.tiktok.com/@leidylaura4783",
+        "facebook": "https://www.facebook.com/1245809785290441/reels/"
+      }
+    },
     {
       "id": "short_362",
       "db_id": 362,
