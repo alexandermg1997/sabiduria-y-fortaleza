@@ -2,8 +2,8 @@
   "metadata": {
     "channel_name": "Sabiduría y Fortaleza",
     "slogan": "Forjando el Carácter a Través de la Historia y la Filosofía",
-    "total_videos": 347,
-    "published_count": 346,
+    "total_videos": 348,
+    "published_count": 347,
     "categories": [
       "Crecimiento Personal",
       "Documentales 16:9",
@@ -12,9 +12,38 @@
       "Reflexiones Profundas",
       "Sabiduría Histórica & Fe"
     ],
-    "last_updated": "2026-12-26 19:41:49 UTC"
+    "last_updated": "2026-12-27 03:12:00 UTC"
   },
   "videos": [
+    {
+      "id": "short_364",
+      "db_id": 364,
+      "type": "short",
+      "format": "9:16",
+      "title": "Un Minuto de Silencio Puede Cambiar Todo Tu Día #Shorts",
+      "description": "A veces el ruido del día te hace olvidar quién eres. No necesitas cambiar toda tu vida hoy: empieza por un solo minuto de silencio.\n\nRespira sin prisa, escucha cómo baja el ritmo de tu pecho y observa qué pensamiento te está robando calma. La claridad no suele llegar corriendo; llega cuando te detienes lo suficiente para escucharte.\n\n¿Qué pensamiento necesitas soltar hoy para recuperar tu paz? Déjanos tu reflexión en los comentarios.\n\n#Shorts #PazInterior #Silencio #SabiduriaYTrascendencia #Calma #Reflexion #Bienestar #CrecimientoPersonal",
+      "youtube_id": "fpBEUgXlKOk",
+      "youtube_url": "https://www.youtube.com/shorts/fpBEUgXlKOk",
+      "embed_url": "https://www.youtube-nocookie.com/embed/fpBEUgXlKOk",
+      "thumbnail_url": "https://img.youtube.com/vi/fpBEUgXlKOk/maxresdefault.jpg",
+      "duration_seconds": 37.0,
+      "duration_formatted": "0:37",
+      "category": "Reflexiones Profundas",
+      "tags": [
+        "Shorts",
+        "Paz Interior",
+        "Silencio",
+        "Sabiduria y Trascendencia",
+        "Calma",
+        "Reflexion"
+      ],
+      "published": true,
+      "created_at": "2026-12-27",
+      "social": {
+        "tiktok": "https://www.tiktok.com/@leidylaura4783",
+        "facebook": "https://www.facebook.com/1245809785290441/reels/"
+      }
+    },
     {
       "id": "short_363",
       "db_id": 363,
