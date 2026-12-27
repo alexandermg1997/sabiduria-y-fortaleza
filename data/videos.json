@@ -2,8 +2,8 @@
   "metadata": {
     "channel_name": "Sabiduría y Fortaleza",
     "slogan": "Forjando el Carácter a Través de la Historia y la Filosofía",
-    "total_videos": 349,
-    "published_count": 348,
+    "total_videos": 350,
+    "published_count": 349,
     "categories": [
       "Crecimiento Personal",
       "Documentales 16:9",
@@ -12,9 +12,38 @@
       "Reflexiones Profundas",
       "Sabiduría Histórica & Fe"
     ],
-    "last_updated": "2026-12-27 07:29:47 UTC"
+    "last_updated": "2026-12-27 17:28:28 UTC"
   },
   "videos": [
+    {
+      "id": "short_367",
+      "db_id": 367,
+      "type": "short",
+      "format": "9:16",
+      "title": "Daniel No Cerró Su Ventana Aunque Orar le Costara la Vida #Shorts",
+      "description": "Cuando Daniel supo que orar le costaría la vida, no cerró su ventana. Tenía más de ochenta años, servía a un rey extranjero y una ley acababa de prohibirle hablar con Dios.\n\nAun así, se arrodilló como cada día. Lo arrojaron a un foso de leones, y al amanecer seguía vivo. Daniel lo explicó así: «Mi Dios envió a su ángel y cerró la boca de los leones».\n\nHay convicciones que no se negocian ni con miedo. ¿Qué ventana sigues cerrando para no incomodar a nadie? Déjanos tu reflexión en los comentarios.\n\n#Shorts #Daniel #HistoriasBiblicas #ReflexionBiblica #SabiduriaYTrascendencia #Fe #Coraje #Conviccion",
+      "youtube_id": "HxT_pCXc9uw",
+      "youtube_url": "https://www.youtube.com/shorts/HxT_pCXc9uw",
+      "embed_url": "https://www.youtube-nocookie.com/embed/HxT_pCXc9uw",
+      "thumbnail_url": "https://img.youtube.com/vi/HxT_pCXc9uw/maxresdefault.jpg",
+      "duration_seconds": 33.0,
+      "duration_formatted": "0:33",
+      "category": "Sabiduría Histórica & Fe",
+      "tags": [
+        "Shorts",
+        "Daniel",
+        "Daniel 6",
+        "Historias Biblicas",
+        "Reflexion Biblica",
+        "Sabiduria y Trascendencia"
+      ],
+      "published": true,
+      "created_at": "2026-12-27",
+      "social": {
+        "tiktok": "https://www.tiktok.com/@leidylaura4783",
+        "facebook": "https://www.facebook.com/1245809785290441/reels/"
+      }
+    },
     {
       "id": "short_365",
       "db_id": 365,
