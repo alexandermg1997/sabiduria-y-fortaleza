@@ -2,8 +2,8 @@
   "metadata": {
     "channel_name": "Sabiduría y Fortaleza",
     "slogan": "Forjando el Carácter a Través de la Historia y la Filosofía",
-    "total_videos": 350,
-    "published_count": 349,
+    "total_videos": 351,
+    "published_count": 350,
     "categories": [
       "Crecimiento Personal",
       "Documentales 16:9",
@@ -12,7 +12,7 @@
       "Reflexiones Profundas",
       "Sabiduría Histórica & Fe"
     ],
-    "last_updated": "2026-12-27 17:28:28 UTC"
+    "last_updated": "2026-12-27 23:31:39 UTC"
   },
   "videos": [
     {
@@ -36,6 +36,35 @@
         "Historias Biblicas",
         "Reflexion Biblica",
         "Sabiduria y Trascendencia"
+      ],
+      "published": true,
+      "created_at": "2026-12-27",
+      "social": {
+        "tiktok": "https://www.tiktok.com/@leidylaura4783",
+        "facebook": "https://www.facebook.com/1245809785290441/reels/"
+      }
+    },
+    {
+      "id": "short_366",
+      "db_id": 366,
+      "type": "short",
+      "format": "9:16",
+      "title": "La Claridad No Llega Antes del Paso, Nace al Caminar #Shorts",
+      "description": "¿Y si no necesitas tenerlo todo claro para empezar? La mente busca certezas, pero la vida se revela caminando.\n\nMuchas veces esperamos sentirnos listos y en esa espera se nos va el momento. Hoy no intentes resolver todo tu futuro: da un paso honesto, respira y observa. La claridad no siempre llega antes del movimiento; muchas veces nace porque te moviste.\n\n¿Cuál es ese paso honesto que has estado postergando esperando sentirte listo? Cuéntanos en los comentarios.\n\n#Shorts #Sabiduria #Estoicismo #SabiduriaYTrascendencia #Claridad #Reflexion #Proposito #CrecimientoPersonal",
+      "youtube_id": "eVIm-Z90His",
+      "youtube_url": "https://www.youtube.com/shorts/eVIm-Z90His",
+      "embed_url": "https://www.youtube-nocookie.com/embed/eVIm-Z90His",
+      "thumbnail_url": "https://img.youtube.com/vi/eVIm-Z90His/maxresdefault.jpg",
+      "duration_seconds": 34.2,
+      "duration_formatted": "0:34",
+      "category": "Estoicismo & Templanza",
+      "tags": [
+        "Shorts",
+        "Sabiduria",
+        "Claridad",
+        "Sabiduria y Trascendencia",
+        "Crecimiento Personal",
+        "Proposito"
       ],
       "published": true,
       "created_at": "2026-12-27",
