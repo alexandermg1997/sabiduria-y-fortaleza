@@ -2,8 +2,8 @@
   "metadata": {
     "channel_name": "Sabiduría y Fortaleza",
     "slogan": "Forjando el Carácter a Través de la Historia y la Filosofía",
-    "total_videos": 351,
-    "published_count": 350,
+    "total_videos": 352,
+    "published_count": 351,
     "categories": [
       "Crecimiento Personal",
       "Documentales 16:9",
@@ -12,9 +12,33 @@
       "Reflexiones Profundas",
       "Sabiduría Histórica & Fe"
     ],
-    "last_updated": "2026-12-27 23:31:39 UTC"
+    "last_updated": "2026-12-28 01:43:55 UTC"
   },
   "videos": [
+    {
+      "id": "short_368",
+      "db_id": 368,
+      "type": "short",
+      "format": "9:16",
+      "title": "Salomón no pidió riquezas. Pidió saber escuchar",
+      "description": "Cuando pudo pedir lo que quisiera, Salomón pidió un corazón que supiera escuchar para distinguir el bien del mal (paráfrasis de 1 Reyes 3:9). La sabiduría empieza reconociendo lo que aún no sabemos. ¿Qué pedirías tú si pudieras pedir una sola cosa?",
+      "youtube_id": "PCkiHSFGZ4E",
+      "youtube_url": "https://www.youtube.com/shorts/PCkiHSFGZ4E",
+      "embed_url": "https://www.youtube-nocookie.com/embed/PCkiHSFGZ4E",
+      "thumbnail_url": "https://img.youtube.com/vi/PCkiHSFGZ4E/maxresdefault.jpg",
+      "duration_seconds": 38.5,
+      "duration_formatted": "0:38",
+      "category": "Sabiduría Histórica & Fe",
+      "tags": [
+        "Sabiduría #Biblia #Salomón #Reflexión #Fe #CrecimientoInterior #Shorts"
+      ],
+      "published": true,
+      "created_at": "2026-12-27",
+      "social": {
+        "tiktok": "https://www.tiktok.com/@leidylaura4783",
+        "facebook": "https://www.facebook.com/1245809785290441/reels/"
+      }
+    },
     {
       "id": "short_367",
       "db_id": 367,
