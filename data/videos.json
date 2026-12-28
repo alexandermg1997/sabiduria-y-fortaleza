@@ -2,8 +2,8 @@
   "metadata": {
     "channel_name": "Sabiduría y Fortaleza",
     "slogan": "Forjando el Carácter a Través de la Historia y la Filosofía",
-    "total_videos": 352,
-    "published_count": 351,
+    "total_videos": 353,
+    "published_count": 352,
     "categories": [
       "Crecimiento Personal",
       "Documentales 16:9",
@@ -12,9 +12,38 @@
       "Reflexiones Profundas",
       "Sabiduría Histórica & Fe"
     ],
-    "last_updated": "2026-12-28 01:43:55 UTC"
+    "last_updated": "2026-12-28 14:15:13 UTC"
   },
   "videos": [
+    {
+      "id": "short_369",
+      "db_id": 369,
+      "type": "short",
+      "format": "9:16",
+      "title": "Tu Camino No Va Tarde, Va a Tu Ritmo #Shorts",
+      "description": "Compararte con otros te roba la calma. Siempre habrá alguien más rápido, más exitoso o más seguro, pero no conoces su historia completa ni el precio que ha pagado.\n\nTu camino no va tarde: va a tu ritmo. Hoy elige una sola cosa pequeña y concreta que puedas mejorar y hazla sin mirar a los lados. La trascendencia no empieza siendo más que nadie; empieza siendo más fiel a quien eres.\n\n¿Qué paso pequeño y concreto vas a dar hoy sin compararte con nadie? Cuéntanos en los comentarios.\n\n#Shorts #Sabiduria #PazInterior #SabiduriaYTrascendencia #CrecimientoPersonal #Reflexion #Proposito #Calma",
+      "youtube_id": "a6l5gI_sJiU",
+      "youtube_url": "https://www.youtube.com/shorts/a6l5gI_sJiU",
+      "embed_url": "https://www.youtube-nocookie.com/embed/a6l5gI_sJiU",
+      "thumbnail_url": "https://img.youtube.com/vi/a6l5gI_sJiU/maxresdefault.jpg",
+      "duration_seconds": 31.3,
+      "duration_formatted": "0:31",
+      "category": "Crecimiento Personal",
+      "tags": [
+        "Shorts",
+        "Sabiduria",
+        "Paz Interior",
+        "Sabiduria y Trascendencia",
+        "Crecimiento Personal",
+        "Reflexion"
+      ],
+      "published": true,
+      "created_at": "2026-12-27",
+      "social": {
+        "tiktok": "https://www.tiktok.com/@leidylaura4783",
+        "facebook": "https://www.facebook.com/1245809785290441/reels/"
+      }
+    },
     {
       "id": "short_368",
       "db_id": 368,
