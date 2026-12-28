@@ -2,8 +2,8 @@
   "metadata": {
     "channel_name": "Sabiduría y Fortaleza",
     "slogan": "Forjando el Carácter a Través de la Historia y la Filosofía",
-    "total_videos": 353,
-    "published_count": 352,
+    "total_videos": 355,
+    "published_count": 353,
     "categories": [
       "Crecimiento Personal",
       "Documentales 16:9",
@@ -12,9 +12,67 @@
       "Reflexiones Profundas",
       "Sabiduría Histórica & Fe"
     ],
-    "last_updated": "2026-12-28 14:15:13 UTC"
+    "last_updated": "2026-12-28 19:00:40 UTC"
   },
   "videos": [
+    {
+      "id": "short_371",
+      "db_id": 371,
+      "type": "short",
+      "format": "9:16",
+      "title": "Diciembre 1914: El Día del Silencio Compartido #Shorts",
+      "description": "Una reflexión sobre la tregua de Navidad de 1914, explorando cómo el silencio y la humanidad compartida pueden surgir en medio del conflicto más brutal de la historia.",
+      "youtube_id": "",
+      "youtube_url": "https://www.youtube.com",
+      "embed_url": "",
+      "thumbnail_url": "assets/banner.jpg",
+      "duration_seconds": 96.5,
+      "duration_formatted": "1:36",
+      "category": "Héroes & Biografías",
+      "tags": [
+        "historia",
+        "paz",
+        "reflexion",
+        "humanidad",
+        "sabiduria",
+        "1914"
+      ],
+      "published": false,
+      "created_at": "2026-12-28",
+      "social": {
+        "tiktok": "",
+        "facebook": ""
+      }
+    },
+    {
+      "id": "short_370",
+      "db_id": 370,
+      "type": "short",
+      "format": "9:16",
+      "title": "La Gratitud Concreta Despierta Tu Alma y Sana la Prisa #Shorts",
+      "description": "No agradezcas en general: nombra una sola cosa. La gratitud vaga se evapora; la concreta te despierta.\n\nHoy elige algo pequeño y real: el agua caliente, una voz querida, el pan sobre la mesa. Míralo un instante más de lo habitual y di en silencio: «esto también es un regalo». Cuando nombras lo que tienes, dejas de perseguir solo lo que falta y el corazón, por fin, descansa en el presente.\n\n¿Qué cosa pequeña y real agradeces hoy por su nombre? Escríbela abajo en los comentarios.\n\n#Shorts #Gratitud #PazInterior #SabiduriaYTrascendencia #Reflexion #Presencia #Calma #Sabiduria",
+      "youtube_id": "U3vpxRvxgvA",
+      "youtube_url": "https://www.youtube.com/shorts/U3vpxRvxgvA",
+      "embed_url": "https://www.youtube-nocookie.com/embed/U3vpxRvxgvA",
+      "thumbnail_url": "https://img.youtube.com/vi/U3vpxRvxgvA/maxresdefault.jpg",
+      "duration_seconds": 31.2,
+      "duration_formatted": "0:31",
+      "category": "Reflexiones Profundas",
+      "tags": [
+        "Shorts",
+        "Gratitud",
+        "Paz Interior",
+        "Sabiduria y Trascendencia",
+        "Reflexion",
+        "Presencia"
+      ],
+      "published": true,
+      "created_at": "2026-12-27",
+      "social": {
+        "tiktok": "https://www.tiktok.com/@leidylaura4783",
+        "facebook": "https://www.facebook.com/1245809785290441/reels/"
+      }
+    },
     {
       "id": "short_369",
       "db_id": 369,
