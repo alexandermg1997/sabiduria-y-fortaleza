@@ -3,7 +3,7 @@
     "channel_name": "Sabiduría y Fortaleza",
     "slogan": "Forjando el Carácter a Través de la Historia y la Filosofía",
     "total_videos": 355,
-    "published_count": 353,
+    "published_count": 354,
     "categories": [
       "Crecimiento Personal",
       "Documentales 16:9",
@@ -12,7 +12,7 @@
       "Reflexiones Profundas",
       "Sabiduría Histórica & Fe"
     ],
-    "last_updated": "2026-12-28 19:00:40 UTC"
+    "last_updated": "2026-12-29 03:02:45 UTC"
   },
   "videos": [
     {
@@ -22,10 +22,10 @@
       "format": "9:16",
       "title": "Diciembre 1914: El Día del Silencio Compartido #Shorts",
       "description": "Una reflexión sobre la tregua de Navidad de 1914, explorando cómo el silencio y la humanidad compartida pueden surgir en medio del conflicto más brutal de la historia.",
-      "youtube_id": "",
-      "youtube_url": "https://www.youtube.com",
-      "embed_url": "",
-      "thumbnail_url": "assets/banner.jpg",
+      "youtube_id": "CFb1xAN2yn0",
+      "youtube_url": "https://www.youtube.com/shorts/CFb1xAN2yn0",
+      "embed_url": "https://www.youtube-nocookie.com/embed/CFb1xAN2yn0",
+      "thumbnail_url": "https://img.youtube.com/vi/CFb1xAN2yn0/maxresdefault.jpg",
       "duration_seconds": 96.5,
       "duration_formatted": "1:36",
       "category": "Héroes & Biografías",
@@ -37,11 +37,11 @@
         "sabiduria",
         "1914"
       ],
-      "published": false,
+      "published": true,
       "created_at": "2026-12-28",
       "social": {
-        "tiktok": "",
-        "facebook": ""
+        "tiktok": "https://www.tiktok.com/@leidylaura4783",
+        "facebook": "https://www.facebook.com/1245809785290441/reels/"
       }
     },
     {
