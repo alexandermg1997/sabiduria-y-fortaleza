@@ -2,8 +2,8 @@
   "metadata": {
     "channel_name": "Sabiduría y Fortaleza",
     "slogan": "Forjando el Carácter a Través de la Historia y la Filosofía",
-    "total_videos": 357,
-    "published_count": 356,
+    "total_videos": 358,
+    "published_count": 357,
     "categories": [
       "Crecimiento Personal",
       "Documentales 16:9",
@@ -12,9 +12,38 @@
       "Reflexiones Profundas",
       "Sabiduría Histórica & Fe"
     ],
-    "last_updated": "2026-12-29 19:37:51 UTC"
+    "last_updated": "2026-12-30 14:03:33 UTC"
   },
   "videos": [
+    {
+      "id": "short_374",
+      "db_id": 374,
+      "type": "short",
+      "format": "9:16",
+      "title": "Simeón y Ana: Esperaron Toda Una Vida Para Sostener la Promesa Un Instante #Shorts",
+      "description": "Reflexión profunda sobre la fidelidad en la espera, basada en el relato bíblico de Simeón y Ana en el templo.",
+      "youtube_id": "0lkjBuN7588",
+      "youtube_url": "https://www.youtube.com/shorts/0lkjBuN7588",
+      "embed_url": "https://www.youtube-nocookie.com/embed/0lkjBuN7588",
+      "thumbnail_url": "https://img.youtube.com/vi/0lkjBuN7588/maxresdefault.jpg",
+      "duration_seconds": 102.3,
+      "duration_formatted": "1:42",
+      "category": "Reflexiones Profundas",
+      "tags": [
+        "Simeon",
+        "Ana",
+        "Biblico",
+        "Esperanza",
+        "Sabiduria",
+        "Trascendencia"
+      ],
+      "published": true,
+      "created_at": "2026-12-29",
+      "social": {
+        "tiktok": "https://www.tiktok.com/@leidylaura4783",
+        "facebook": "https://www.facebook.com/1245809785290441/reels/"
+      }
+    },
     {
       "id": "short_373",
       "db_id": 373,
