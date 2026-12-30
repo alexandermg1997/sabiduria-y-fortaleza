@@ -23,11 +23,11 @@ window.SITE_CONFIG = {
     youtubeChannelUrl: "https://www.youtube.com/@sabiduriaytrascendencia",
     youtubeSubscribeUrl: "https://www.youtube.com/@sabiduriaytrascendencia?sub_confirmation=1",
     instagramUrl: "https://www.instagram.com/sabiduriaytrascendencia/",
-    tiktokUrl: "https://www.tiktok.com/@leidylaura4783",
+    tiktokUrl: "https://www.tiktok.com/@sabiduriaytrascendencia",
     threadsUrl: "https://www.threads.net/@sabiduriaytrascendencia",
     whatsappChannelUrl: "https://whatsapp.com/channel/0029Vb1nXYZ", // Enlace de canal WhatsApp
     telegramUrl: "https://t.me/sabiduriaytrascendencia", // Enlace de Telegram
-    facebookUrl: "https://www.facebook.com/1245809785290441/reels/",
+    facebookUrl: "https://www.facebook.com/profile.php?id=61594044548855",
     xUrl: "https://x.com",
     pinterestUrl: "https://pinterest.com",
 
