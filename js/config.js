@@ -28,8 +28,8 @@ window.SITE_CONFIG = {
     whatsappChannelUrl: "https://whatsapp.com/channel/0029Vb1nXYZ", // Enlace de canal WhatsApp
     telegramUrl: "https://t.me/sabiduriaytrascendencia", // Enlace de Telegram
     facebookUrl: "https://www.facebook.com/profile.php?id=61594044548855",
-    xUrl: "https://x.com",
-    pinterestUrl: "https://pinterest.com",
+    xUrl: "https://x.com/SabiduriaTrasc",
+    pinterestUrl: "https://www.pinterest.com/sabiduriaytrascendencia/",
 
     // Recurso gratuito Lead Magnet
     leadMagnet: {
