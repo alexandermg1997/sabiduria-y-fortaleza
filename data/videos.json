@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "channel_name": "Sabiduría y Fortaleza",
+    "channel_name": "Sabiduría y Trascendencia",
     "slogan": "Forjando el Carácter a Través de la Historia y la Filosofía",
-    "total_videos": 358,
+    "total_videos": 359,
     "published_count": 357,
     "categories": [
       "Crecimiento Personal",
@@ -12,9 +12,41 @@
       "Reflexiones Profundas",
       "Sabiduría Histórica & Fe"
     ],
-    "last_updated": "2026-12-30 14:03:33 UTC"
+    "last_updated": "2026-12-30 17:57:35 UTC"
   },
   "videos": [
+    {
+      "id": "short_375",
+      "db_id": 375,
+      "type": "short",
+      "format": "9:16",
+      "title": "José de Nazaret: El Hombre Justo Que Eligió Proteger en Silencio #Shorts",
+      "description": "Una reflexión sobre la fuerza del silencio y la protección en la historia de José de Nazaret según Mateo 1:18-25.",
+      "youtube_id": "",
+      "youtube_url": "https://www.youtube.com",
+      "embed_url": "",
+      "thumbnail_url": "assets/banner.jpg",
+      "duration_seconds": 95.0,
+      "duration_formatted": "1:35",
+      "category": "Sabiduría Histórica & Fe",
+      "tags": [
+        "JoseDeNazaret",
+        "Biblia",
+        "Sabiduria",
+        "Silencio",
+        "Nazaret",
+        "Mateo"
+      ],
+      "published": false,
+      "created_at": "2026-12-30",
+      "social": {
+        "tiktok": "",
+        "facebook": ""
+      },
+      "slug": "jose-de-nazaret-el-hombre-justo-que-eligio-proteger-en-silencio",
+      "page_url": "obras/jose-de-nazaret-el-hombre-justo-que-eligio-proteger-en-silencio.html",
+      "category_slug": "sabiduria-historica-fe"
+    },
     {
       "id": "short_374",
       "db_id": 374,
@@ -42,7 +74,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "simeon-y-ana-esperaron-toda-una-vida-para-sostener-la-promesa-un",
+      "page_url": "obras/simeon-y-ana-esperaron-toda-una-vida-para-sostener-la-promesa-un.html",
+      "category_slug": "reflexiones-profundas"
     },
     {
       "id": "short_373",
@@ -71,7 +106,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "antes-de-que-termine-el-ano-soltar-no-es-perder-es-dejar-espacio",
+      "page_url": "obras/antes-de-que-termine-el-ano-soltar-no-es-perder-es-dejar-espacio.html",
+      "category_slug": "reflexiones-profundas"
     },
     {
       "id": "short_372",
@@ -100,7 +138,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "aristoteles-la-sabiduria-del-invierno-para-encontrar-calma",
+      "page_url": "obras/aristoteles-la-sabiduria-del-invierno-para-encontrar-calma.html",
+      "category_slug": "heroes-biografias"
     },
     {
       "id": "short_371",
@@ -129,7 +170,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "diciembre-1914-el-dia-del-silencio-compartido",
+      "page_url": "obras/diciembre-1914-el-dia-del-silencio-compartido.html",
+      "category_slug": "heroes-biografias"
     },
     {
       "id": "short_370",
@@ -158,7 +202,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "la-gratitud-concreta-despierta-tu-alma-y-sana-la-prisa",
+      "page_url": "obras/la-gratitud-concreta-despierta-tu-alma-y-sana-la-prisa.html",
+      "category_slug": "reflexiones-profundas"
     },
     {
       "id": "short_369",
@@ -187,7 +234,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "tu-camino-no-va-tarde-va-a-tu-ritmo",
+      "page_url": "obras/tu-camino-no-va-tarde-va-a-tu-ritmo.html",
+      "category_slug": "crecimiento-personal"
     },
     {
       "id": "short_368",
@@ -211,7 +261,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "salomon-no-pidio-riquezas-pidio-saber-escuchar",
+      "page_url": "obras/salomon-no-pidio-riquezas-pidio-saber-escuchar.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_367",
@@ -240,7 +293,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "daniel-no-cerro-su-ventana-aunque-orar-le-costara-la-vida",
+      "page_url": "obras/daniel-no-cerro-su-ventana-aunque-orar-le-costara-la-vida.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_366",
@@ -269,7 +325,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "la-claridad-no-llega-antes-del-paso-nace-al-caminar",
+      "page_url": "obras/la-claridad-no-llega-antes-del-paso-nace-al-caminar.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_365",
@@ -298,7 +357,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "no-necesitas-tener-todo-resuelto-para-vivir-en-paz",
+      "page_url": "obras/no-necesitas-tener-todo-resuelto-para-vivir-en-paz.html",
+      "category_slug": "reflexiones-profundas"
     },
     {
       "id": "short_364",
@@ -327,7 +389,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "un-minuto-de-silencio-puede-cambiar-todo-tu-dia",
+      "page_url": "obras/un-minuto-de-silencio-puede-cambiar-todo-tu-dia.html",
+      "category_slug": "reflexiones-profundas"
     },
     {
       "id": "short_363",
@@ -356,7 +421,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "charles-dickens-las-seis-semanas-en-la-niebla-que-cambiaron-la",
+      "page_url": "obras/charles-dickens-las-seis-semanas-en-la-niebla-que-cambiaron-la.html",
+      "category_slug": "heroes-biografias"
     },
     {
       "id": "short_362",
@@ -385,7 +453,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "gail-halvorsen-los-panuelos-que-llevaron-esperanza-al-invierno-de",
+      "page_url": "obras/gail-halvorsen-los-panuelos-que-llevaron-esperanza-al-invierno-de.html",
+      "category_slug": "heroes-biografias"
     },
     {
       "id": "short_361",
@@ -414,7 +485,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-rey-de-reyes-no-nacio-en-un-palacio",
+      "page_url": "obras/el-rey-de-reyes-no-nacio-en-un-palacio.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_360",
@@ -443,7 +517,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "diciembre-de-1914-la-noche-en-que-dos-bandos-compartieron-pan-en",
+      "page_url": "obras/diciembre-de-1914-la-noche-en-que-dos-bandos-compartieron-pan-en.html",
+      "category_slug": "heroes-biografias"
     },
     {
       "id": "short_359",
@@ -472,7 +549,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "la-noche-en-que-seneca-supo-que-moriria-y-que-escribio",
+      "page_url": "obras/la-noche-en-que-seneca-supo-que-moriria-y-que-escribio.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_358",
@@ -501,7 +581,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "eunice-foote-lo-que-dos-cilindros-al-sol-revelaron",
+      "page_url": "obras/eunice-foote-lo-que-dos-cilindros-al-sol-revelaron.html",
+      "category_slug": "heroes-biografias"
     },
     {
       "id": "short_357",
@@ -530,7 +613,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "jose-ante-sus-hermanos-el-dia-que-lloro-en-secreto-para-perdonar",
+      "page_url": "obras/jose-ante-sus-hermanos-el-dia-que-lloro-en-secreto-para-perdonar.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_356",
@@ -559,7 +645,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "omar-khayyam-el-astronomo-persa-que-midio-el-tiempo-con-mas",
+      "page_url": "obras/omar-khayyam-el-astronomo-persa-que-midio-el-tiempo-con-mas.html",
+      "category_slug": "heroes-biografias"
     },
     {
       "id": "short_355",
@@ -588,7 +677,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "rita-levi-montalcini-la-mente-que-florecio-en-la-adversidad",
+      "page_url": "obras/rita-levi-montalcini-la-mente-que-florecio-en-la-adversidad.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_354",
@@ -617,7 +709,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "tabita-las-tunicas-que-contaron-su-historia",
+      "page_url": "obras/tabita-las-tunicas-que-contaron-su-historia.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_353",
@@ -646,7 +741,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "tu-youyou-la-cientifica-que-hallo-la-cura-en-textos-milenarios",
+      "page_url": "obras/tu-youyou-la-cientifica-que-hallo-la-cura-en-textos-milenarios.html",
+      "category_slug": "heroes-biografias"
     },
     {
       "id": "short_352",
@@ -675,7 +773,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "hildegarda-de-bingen-la-voz-que-curo-la-oscuridad-medieval",
+      "page_url": "obras/hildegarda-de-bingen-la-voz-que-curo-la-oscuridad-medieval.html",
+      "category_slug": "heroes-biografias"
     },
     {
       "id": "short_351",
@@ -704,7 +805,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "job-cuando-el-dolor-es-tan-grande-que-nadie-se-atreve-a-hablar",
+      "page_url": "obras/job-cuando-el-dolor-es-tan-grande-que-nadie-se-atreve-a-hablar.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_350",
@@ -733,7 +837,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "rachel-carson-la-voz-silenciosa-que-desperto-al-planeta",
+      "page_url": "obras/rachel-carson-la-voz-silenciosa-que-desperto-al-planeta.html",
+      "category_slug": "heroes-biografias"
     },
     {
       "id": "short_349",
@@ -762,7 +869,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "betesda-cuando-el-cansancio-de-esperar-se-encuentra-con-la-gracia",
+      "page_url": "obras/betesda-cuando-el-cansancio-de-esperar-se-encuentra-con-la-gracia.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_348",
@@ -791,7 +901,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "wangari-maathai-el-poder-de-una-semilla-contra-el-miedo",
+      "page_url": "obras/wangari-maathai-el-poder-de-una-semilla-contra-el-miedo.html",
+      "category_slug": "heroes-biografias"
     },
     {
       "id": "short_347",
@@ -820,7 +933,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "agar-en-el-desierto-cuando-dios-escucha-el-llanto-oculto",
+      "page_url": "obras/agar-en-el-desierto-cuando-dios-escucha-el-llanto-oculto.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_346",
@@ -849,7 +965,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "wu-zetian-el-poder-del-silencio-ante-el-caos",
+      "page_url": "obras/wu-zetian-el-poder-del-silencio-ante-el-caos.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_345",
@@ -877,7 +996,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "anton-chejov-el-medico-y-escritor-que-sanaba-el-alma-con-silencio",
+      "page_url": "obras/anton-chejov-el-medico-y-escritor-que-sanaba-el-alma-con-silencio.html",
+      "category_slug": "heroes-biografias"
     },
     {
       "id": "short_344",
@@ -905,7 +1027,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": ""
-      }
+      },
+      "slug": "katsushika-hokusai-la-persistencia-del-arte-que-desafio-al-tiempo",
+      "page_url": "obras/katsushika-hokusai-la-persistencia-del-arte-que-desafio-al-tiempo.html",
+      "category_slug": "heroes-biografias"
     },
     {
       "id": "short_343",
@@ -934,7 +1059,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "oseas-el-perdon-que-paga-el-precio-de-tu-libertad",
+      "page_url": "obras/oseas-el-perdon-que-paga-el-precio-de-tu-libertad.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_342",
@@ -963,7 +1091,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "maria-magdalena-cuando-una-sola-palabra-sana-el-dolor-del-duelo",
+      "page_url": "obras/maria-magdalena-cuando-una-sola-palabra-sana-el-dolor-del-duelo.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_341",
@@ -992,7 +1123,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "upendra-nath-el-editor-que-curo-la-pobreza-con-libros",
+      "page_url": "obras/upendra-nath-el-editor-que-curo-la-pobreza-con-libros.html",
+      "category_slug": "heroes-biografias"
     },
     {
       "id": "short_340",
@@ -1021,7 +1155,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-toque-silencioso-la-mujer-que-solo-queria-sanar-en-secreto",
+      "page_url": "obras/el-toque-silencioso-la-mujer-que-solo-queria-sanar-en-secreto.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_339",
@@ -1050,7 +1187,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "la-sabiduria-del-desierto-el-silencio-que-todo-lo-sabe",
+      "page_url": "obras/la-sabiduria-del-desierto-el-silencio-que-todo-lo-sabe.html",
+      "category_slug": "heroes-biografias"
     },
     {
       "id": "short_338",
@@ -1078,7 +1218,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "rabi-a-al-adawiyya-el-secreto-del-amor-que-no-pide-nada-a-cambio",
+      "page_url": "obras/rabi-a-al-adawiyya-el-secreto-del-amor-que-no-pide-nada-a-cambio.html",
+      "category_slug": "heroes-biografias"
     },
     {
       "id": "short_337",
@@ -1107,7 +1250,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "zhang-heng-el-sabio-que-escuchaba-a-la-tierra-a-cientos-de",
+      "page_url": "obras/zhang-heng-el-sabio-que-escuchaba-a-la-tierra-a-cientos-de.html",
+      "category_slug": "heroes-biografias"
     },
     {
       "id": "short_336",
@@ -1136,7 +1282,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "al-juarismi-el-sabio-de-bagdad-que-invento-el-algebra-para",
+      "page_url": "obras/al-juarismi-el-sabio-de-bagdad-que-invento-el-algebra-para.html",
+      "category_slug": "heroes-biografias"
     },
     {
       "id": "short_335",
@@ -1165,7 +1314,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "dashrath-manjhi-el-hombre-que-partio-una-montana-en-dos-con-un",
+      "page_url": "obras/dashrath-manjhi-el-hombre-que-partio-una-montana-en-dos-con-un.html",
+      "category_slug": "heroes-biografias"
     },
     {
       "id": "short_334",
@@ -1193,7 +1345,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "ibn-khaldun-el-genio-que-descifro-el-pulso-de-la-historia",
+      "page_url": "obras/ibn-khaldun-el-genio-que-descifro-el-pulso-de-la-historia.html",
+      "category_slug": "heroes-biografias"
     },
     {
       "id": "short_333",
@@ -1222,7 +1377,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "zheng-he-el-almirante-de-los-siete-mares-que-navego-en-paz",
+      "page_url": "obras/zheng-he-el-almirante-de-los-siete-mares-que-navego-en-paz.html",
+      "category_slug": "heroes-biografias"
     },
     {
       "id": "short_332",
@@ -1251,7 +1409,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "jose-cuando-el-llanto-rompe-anos-de-silencio-y-rencor",
+      "page_url": "obras/jose-cuando-el-llanto-rompe-anos-de-silencio-y-rencor.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_331",
@@ -1280,7 +1441,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "sequoyah-el-hombre-que-regalo-una-voz-escrita-a-todo-un-pueblo",
+      "page_url": "obras/sequoyah-el-hombre-que-regalo-una-voz-escrita-a-todo-un-pueblo.html",
+      "category_slug": "heroes-biografias"
     },
     {
       "id": "short_330",
@@ -1308,7 +1472,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "avicenna-el-medico-que-comprendio-que-la-paz-mental-cura-el-cuerpo",
+      "page_url": "obras/avicenna-el-medico-que-comprendio-que-la-paz-mental-cura-el-cuerpo.html",
+      "category_slug": "heroes-biografias"
     },
     {
       "id": "short_329",
@@ -1336,7 +1503,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "adi-shankara-el-secreto-de-la-no-dualidad-para-una-paz",
+      "page_url": "obras/adi-shankara-el-secreto-de-la-no-dualidad-para-una-paz.html",
+      "category_slug": "heroes-biografias"
     },
     {
       "id": "short_328",
@@ -1365,7 +1535,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "pedro-el-fuego-en-la-playa-que-borro-su-culpa-mas-oscura",
+      "page_url": "obras/pedro-el-fuego-en-la-playa-que-borro-su-culpa-mas-oscura.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_327",
@@ -1394,7 +1567,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "lal-ded-la-sabia-que-caminaba-desnuda-buscando-la-verdad",
+      "page_url": "obras/lal-ded-la-sabia-que-caminaba-desnuda-buscando-la-verdad.html",
+      "category_slug": "heroes-biografias"
     },
     {
       "id": "short_326",
@@ -1423,7 +1599,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "rut-la-promesa-de-no-dejarte-solo-en-tu-peor-momento",
+      "page_url": "obras/rut-la-promesa-de-no-dejarte-solo-en-tu-peor-momento.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_325",
@@ -1452,7 +1631,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "akbar-el-emperador-que-unio-mundos-divididos",
+      "page_url": "obras/akbar-el-emperador-que-unio-mundos-divididos.html",
+      "category_slug": "heroes-biografias"
     },
     {
       "id": "short_324",
@@ -1481,7 +1663,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "la-sunamita-cuando-el-corazon-roto-encuentra-un-milagro-inesperado",
+      "page_url": "obras/la-sunamita-cuando-el-corazon-roto-encuentra-un-milagro-inesperado.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_323",
@@ -1510,7 +1695,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "al-kindi-el-filosofo-arabe-que-sano-con-sonidos",
+      "page_url": "obras/al-kindi-el-filosofo-arabe-que-sano-con-sonidos.html",
+      "category_slug": "heroes-biografias"
     },
     {
       "id": "short_322",
@@ -1539,7 +1727,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "martha-nussbaum-la-fortaleza-de-aceptar-nuestra-fragilidad",
+      "page_url": "obras/martha-nussbaum-la-fortaleza-de-aceptar-nuestra-fragilidad.html",
+      "category_slug": "heroes-biografias"
     },
     {
       "id": "short_321",
@@ -1568,7 +1759,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "jairo-el-amor-que-desafia-lo-imposible-y-restaura-la-esperanza",
+      "page_url": "obras/jairo-el-amor-que-desafia-lo-imposible-y-restaura-la-esperanza.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_320",
@@ -1597,7 +1791,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "chiyo-ni-el-haiku-que-revela-la-belleza-en-lo-efimero",
+      "page_url": "obras/chiyo-ni-el-haiku-que-revela-la-belleza-en-lo-efimero.html",
+      "category_slug": "heroes-biografias"
     },
     {
       "id": "short_319",
@@ -1626,7 +1823,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "la-viuda-de-nain-cuando-el-dolor-mas-grande-recibe-un-consuelo",
+      "page_url": "obras/la-viuda-de-nain-cuando-el-dolor-mas-grande-recibe-un-consuelo.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_318",
@@ -1655,7 +1855,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "brahmagupta-el-hombre-que-encontro-el-todo-en-la-nada",
+      "page_url": "obras/brahmagupta-el-hombre-que-encontro-el-todo-en-la-nada.html",
+      "category_slug": "heroes-biografias"
     },
     {
       "id": "short_317",
@@ -1684,7 +1887,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "ana-en-silo-la-mujer-que-lloro-sin-voz-porque-ya-no-tenia",
+      "page_url": "obras/ana-en-silo-la-mujer-que-lloro-sin-voz-porque-ya-no-tenia.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_316",
@@ -1713,7 +1919,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "malala-el-lapiz-que-rompio-el-silencio-y-desperto-al-mundo",
+      "page_url": "obras/malala-el-lapiz-que-rompio-el-silencio-y-desperto-al-mundo.html",
+      "category_slug": "heroes-biografias"
     },
     {
       "id": "short_315",
@@ -1742,7 +1951,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "martha-graham-el-cuerpo-que-rompio-el-silencio-y-creo-un-arte",
+      "page_url": "obras/martha-graham-el-cuerpo-que-rompio-el-silencio-y-creo-un-arte.html",
+      "category_slug": "heroes-biografias"
     },
     {
       "id": "short_314",
@@ -1771,7 +1983,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "mefiboset-el-olvidado-que-el-rey-mando-a-buscar",
+      "page_url": "obras/mefiboset-el-olvidado-que-el-rey-mando-a-buscar.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_313",
@@ -1800,7 +2015,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "la-danza-que-detuvo-la-guerra-el-poder-de-la-belleza",
+      "page_url": "obras/la-danza-que-detuvo-la-guerra-el-poder-de-la-belleza.html",
+      "category_slug": "heroes-biografias"
     },
     {
       "id": "short_312",
@@ -1829,7 +2047,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "al-biruni-el-sabio-que-viajo-mil-anos-en-el-tiempo-con-solo-un",
+      "page_url": "obras/al-biruni-el-sabio-que-viajo-mil-anos-en-el-tiempo-con-solo-un.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_311",
@@ -1858,7 +2079,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "li-ching-chao-cuando-el-mundo-se-rompe-la-poesia-resurge",
+      "page_url": "obras/li-ching-chao-cuando-el-mundo-se-rompe-la-poesia-resurge.html",
+      "category_slug": "heroes-biografias"
     },
     {
       "id": "short_310",
@@ -1887,7 +2111,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "bose-el-genio-que-corrigio-a-einstein-con-una-carta",
+      "page_url": "obras/bose-el-genio-que-corrigio-a-einstein-con-una-carta.html",
+      "category_slug": "heroes-biografias"
     },
     {
       "id": "short_309",
@@ -1916,7 +2143,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "murasaki-shikibu-el-poder-del-observador-silencioso",
+      "page_url": "obras/murasaki-shikibu-el-poder-del-observador-silencioso.html",
+      "category_slug": "heroes-biografias"
     },
     {
       "id": "short_308",
@@ -1945,7 +2175,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "hipatia-la-verdad-que-ningun-fuego-pudo-apagar",
+      "page_url": "obras/hipatia-la-verdad-que-ningun-fuego-pudo-apagar.html",
+      "category_slug": "heroes-biografias"
     },
     {
       "id": "short_307",
@@ -1974,7 +2207,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "akhenaton-el-faraon-que-vio-un-dios-unico-en-el-sol",
+      "page_url": "obras/akhenaton-el-faraon-que-vio-un-dios-unico-en-el-sol.html",
+      "category_slug": "heroes-biografias"
     },
     {
       "id": "short_306",
@@ -2003,7 +2239,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "in-ixtli-in-yollotl-el-secreto-para-forjar-un-corazon-de-piedra",
+      "page_url": "obras/in-ixtli-in-yollotl-el-secreto-para-forjar-un-corazon-de-piedra.html",
+      "category_slug": "heroes-biografias"
     },
     {
       "id": "short_305",
@@ -2032,7 +2271,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "wang-yangming-el-filosofo-que-descubrio-la-verdad-en-la-solitud",
+      "page_url": "obras/wang-yangming-el-filosofo-que-descubrio-la-verdad-en-la-solitud.html",
+      "category_slug": "heroes-biografias"
     },
     {
       "id": "short_304",
@@ -2061,7 +2303,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "hatshepsut-la-faraona-que-reino-en-la-tierra-y-alcanzo-las",
+      "page_url": "obras/hatshepsut-la-faraona-que-reino-en-la-tierra-y-alcanzo-las.html",
+      "category_slug": "heroes-biografias"
     },
     {
       "id": "short_303",
@@ -2090,7 +2335,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "mansa-musa-el-rey-de-oro-que-compartio-el-conocimiento",
+      "page_url": "obras/mansa-musa-el-rey-de-oro-que-compartio-el-conocimiento.html",
+      "category_slug": "heroes-biografias"
     },
     {
       "id": "short_302",
@@ -2119,7 +2367,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "pachacutec-el-principe-que-transformo-un-pueblo-en-el-imperio-del",
+      "page_url": "obras/pachacutec-el-principe-que-transformo-un-pueblo-en-el-imperio-del.html",
+      "category_slug": "heroes-biografias"
     },
     {
       "id": "short_301",
@@ -2148,7 +2399,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "sor-juana-ines-de-la-cruz-cuando-le-quitaron-sus-cuatro-mil",
+      "page_url": "obras/sor-juana-ines-de-la-cruz-cuando-le-quitaron-sus-cuatro-mil.html",
+      "category_slug": "heroes-biografias"
     },
     {
       "id": "short_300",
@@ -2177,7 +2431,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "matsuo-basho-el-poeta-que-quemo-sus-posesiones-y-camino-dos-mil",
+      "page_url": "obras/matsuo-basho-el-poeta-que-quemo-sus-posesiones-y-camino-dos-mil.html",
+      "category_slug": "reflexiones-profundas"
     },
     {
       "id": "short_299",
@@ -2206,7 +2463,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "srinivasa-ramanujan-el-joven-sin-titulo-que-escribio-las-formulas",
+      "page_url": "obras/srinivasa-ramanujan-el-joven-sin-titulo-que-escribio-las-formulas.html",
+      "category_slug": "heroes-biografias"
     },
     {
       "id": "short_298",
@@ -2235,7 +2495,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "leonardo-da-vinci-el-genio-que-nunca-dejo-de-preguntar",
+      "page_url": "obras/leonardo-da-vinci-el-genio-que-nunca-dejo-de-preguntar.html",
+      "category_slug": "heroes-biografias"
     },
     {
       "id": "short_297",
@@ -2264,7 +2527,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "avicena-el-medico-que-sanaba-el-alma-y-la-mente",
+      "page_url": "obras/avicena-el-medico-que-sanaba-el-alma-y-la-mente.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_296",
@@ -2293,7 +2559,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "pakal-el-grande-el-rey-maya-que-construyo-un-puente-al-cosmos",
+      "page_url": "obras/pakal-el-grande-el-rey-maya-que-construyo-un-puente-al-cosmos.html",
+      "category_slug": "heroes-biografias"
     },
     {
       "id": "short_295",
@@ -2322,7 +2591,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "florence-nightingale-la-mujer-que-vencio-la-oscuridad-con-una",
+      "page_url": "obras/florence-nightingale-la-mujer-que-vencio-la-oscuridad-con-una.html",
+      "category_slug": "heroes-biografias"
     },
     {
       "id": "short_294",
@@ -2351,7 +2623,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "fiodor-dostoyevski-los-cinco-minutos-en-la-nieve-que-despertaron",
+      "page_url": "obras/fiodor-dostoyevski-los-cinco-minutos-en-la-nieve-que-despertaron.html",
+      "category_slug": "heroes-biografias"
     },
     {
       "id": "short_293",
@@ -2380,7 +2655,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-almirante-yi-sun-sin-traicionado-por-su-rey-invencible-con",
+      "page_url": "obras/el-almirante-yi-sun-sin-traicionado-por-su-rey-invencible-con.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_292",
@@ -2409,7 +2687,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "ibn-al-haytham-alhazen-diez-anos-encerrado-a-oscuras-para",
+      "page_url": "obras/ibn-al-haytham-alhazen-diez-anos-encerrado-a-oscuras-para.html",
+      "category_slug": "crecimiento-personal"
     },
     {
       "id": "short_291",
@@ -2438,7 +2719,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "nezahualcoyotl-el-principe-fugitivo-que-dormia-en-los-arboles-y",
+      "page_url": "obras/nezahualcoyotl-el-principe-fugitivo-que-dormia-en-los-arboles-y.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_290",
@@ -2467,7 +2751,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "buena-o-mala-suerte-la-sabiduria-de-sai-weng-y-el-caballo-perdido",
+      "page_url": "obras/buena-o-mala-suerte-la-sabiduria-de-sai-weng-y-el-caballo-perdido.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_289",
@@ -2496,7 +2783,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-despertar-de-la-compasion-el-rey-ashoka-tras-la-batalla-de",
+      "page_url": "obras/el-despertar-de-la-compasion-el-rey-ashoka-tras-la-batalla-de.html",
+      "category_slug": "heroes-biografias"
     },
     {
       "id": "short_288",
@@ -2525,7 +2815,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "las-manos-vacias-del-conquistador-la-ultima-leccion-de-alejandro",
+      "page_url": "obras/las-manos-vacias-del-conquistador-la-ultima-leccion-de-alejandro.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_287",
@@ -2554,7 +2847,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "la-dignidad-en-lo-pequeno-la-leccion-de-epaminondas-en-las-cloacas",
+      "page_url": "obras/la-dignidad-en-lo-pequeno-la-leccion-de-epaminondas-en-las-cloacas.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_286",
@@ -2583,7 +2879,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "la-ilusion-de-la-fortuna-la-leccion-de-solon-ante-el-rey-creso",
+      "page_url": "obras/la-ilusion-de-la-fortuna-la-leccion-de-solon-ante-el-rey-creso.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_285",
@@ -2612,7 +2911,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "la-mente-sin-miedo-la-leccion-del-maestro-de-te-y-la-katana",
+      "page_url": "obras/la-mente-sin-miedo-la-leccion-del-maestro-de-te-y-la-katana.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_284",
@@ -2641,7 +2943,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "la-venganza-mas-noble-la-leccion-de-marco-aurelio-ante-la-traicion",
+      "page_url": "obras/la-venganza-mas-noble-la-leccion-de-marco-aurelio-ante-la-traicion.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_283",
@@ -2670,7 +2975,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-arte-de-no-caer-en-la-provocacion-la-paciencia-de-quinto-fabio",
+      "page_url": "obras/el-arte-de-no-caer-en-la-provocacion-la-paciencia-de-quinto-fabio.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_282",
@@ -2699,7 +3007,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "la-preparacion-silenciosa-la-leccion-de-roald-amundsen-en-el-fin",
+      "page_url": "obras/la-preparacion-silenciosa-la-leccion-de-roald-amundsen-en-el-fin.html",
+      "category_slug": "crecimiento-personal"
     },
     {
       "id": "short_281",
@@ -2728,7 +3039,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-encuentro-de-shams-y-rumi-el-fuego-de-la-sabiduria-interior",
+      "page_url": "obras/el-encuentro-de-shams-y-rumi-el-fuego-de-la-sabiduria-interior.html",
+      "category_slug": "reflexiones-profundas"
     },
     {
       "id": "short_280",
@@ -2757,7 +3071,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "no-toques-mis-circulos-el-santuario-mental-de-arquimedes",
+      "page_url": "obras/no-toques-mis-circulos-el-santuario-mental-de-arquimedes.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_279",
@@ -2786,7 +3103,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "la-leccion-del-desierto-ibn-battuta-y-la-taza-de-agua",
+      "page_url": "obras/la-leccion-del-desierto-ibn-battuta-y-la-taza-de-agua.html",
+      "category_slug": "reflexiones-profundas"
     },
     {
       "id": "short_278",
@@ -2815,7 +3135,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-genio-que-rompio-su-fortuna-el-sacrificio-de-nikola-tesla",
+      "page_url": "obras/el-genio-que-rompio-su-fortuna-el-sacrificio-de-nikola-tesla.html",
+      "category_slug": "reflexiones-profundas"
     },
     {
       "id": "short_277",
@@ -2844,7 +3167,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-ultimo-paseo-de-los-huerfanos-la-dignidad-de-janusz-korczak",
+      "page_url": "obras/el-ultimo-paseo-de-los-huerfanos-la-dignidad-de-janusz-korczak.html",
+      "category_slug": "reflexiones-profundas"
     },
     {
       "id": "short_276",
@@ -2873,7 +3199,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "kintsugi-la-belleza-de-las-heridas-doradas",
+      "page_url": "obras/kintsugi-la-belleza-de-las-heridas-doradas.html",
+      "category_slug": "crecimiento-personal"
     },
     {
       "id": "short_275",
@@ -2902,7 +3231,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "la-conquista-de-robben-island-la-leccion-de-nelson-mandela",
+      "page_url": "obras/la-conquista-de-robben-island-la-leccion-de-nelson-mandela.html",
+      "category_slug": "heroes-biografias"
     },
     {
       "id": "short_274",
@@ -2931,7 +3263,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-bote-vacio-la-sabiduria-taoista-de-chuang-tzu",
+      "page_url": "obras/el-bote-vacio-la-sabiduria-taoista-de-chuang-tzu.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_273",
@@ -2960,7 +3295,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "la-carta-jamas-enviada-el-secreto-del-autocontrol-de-abraham",
+      "page_url": "obras/la-carta-jamas-enviada-el-secreto-del-autocontrol-de-abraham.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_272",
@@ -2989,7 +3327,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "la-travesia-sin-retorno-la-determinacion-de-fridtjof-nansen",
+      "page_url": "obras/la-travesia-sin-retorno-la-determinacion-de-fridtjof-nansen.html",
+      "category_slug": "reflexiones-profundas"
     },
     {
       "id": "short_271",
@@ -3018,7 +3359,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "la-fuerza-de-la-calma-la-estrategia-de-zhuge-liang",
+      "page_url": "obras/la-fuerza-de-la-calma-la-estrategia-de-zhuge-liang.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_270",
@@ -3047,7 +3391,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-vuelo-del-simurg-la-busqueda-interior-de-farid-ud-din-attar",
+      "page_url": "obras/el-vuelo-del-simurg-la-busqueda-interior-de-farid-ud-din-attar.html",
+      "category_slug": "reflexiones-profundas"
     },
     {
       "id": "short_269",
@@ -3076,7 +3423,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "cincelar-tu-propia-grandeza-la-leccion-de-miguel-angel",
+      "page_url": "obras/cincelar-tu-propia-grandeza-la-leccion-de-miguel-angel.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_268",
@@ -3105,7 +3455,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "las-visas-de-la-vida-la-valentia-moral-de-chiune-sugihara",
+      "page_url": "obras/las-visas-de-la-vida-la-valentia-moral-de-chiune-sugihara.html",
+      "category_slug": "heroes-biografias"
     },
     {
       "id": "short_267",
@@ -3134,7 +3487,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-arte-de-vencer-sin-pelear-la-leccion-de-miyamoto-musashi",
+      "page_url": "obras/el-arte-de-vencer-sin-pelear-la-leccion-de-miyamoto-musashi.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_266",
@@ -3163,7 +3519,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "la-riqueza-del-desapego-la-leccion-de-marie-curie",
+      "page_url": "obras/la-riqueza-del-desapego-la-leccion-de-marie-curie.html",
+      "category_slug": "reflexiones-profundas"
     },
     {
       "id": "short_265",
@@ -3192,7 +3551,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "la-frase-que-cambia-todo-el-secreto-del-anillo-persa",
+      "page_url": "obras/la-frase-que-cambia-todo-el-secreto-del-anillo-persa.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_264",
@@ -3221,7 +3583,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-liderazgo-cuando-todo-colapsa-la-odisea-de-ernest-shackleton",
+      "page_url": "obras/el-liderazgo-cuando-todo-colapsa-la-odisea-de-ernest-shackleton.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_263",
@@ -3250,7 +3615,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "la-fuerza-de-no-defenderte-la-leccion-del-maestro-hakuin",
+      "page_url": "obras/la-fuerza-de-no-defenderte-la-leccion-del-maestro-hakuin.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_262",
@@ -3279,7 +3647,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "la-riqueza-que-nadie-te-puede-quitar-la-leccion-de-bias-de-priene",
+      "page_url": "obras/la-riqueza-que-nadie-te-puede-quitar-la-leccion-de-bias-de-priene.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_261",
@@ -3308,7 +3679,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "la-verdadera-grandeza-de-saber-soltar-la-leccion-de-cincinato",
+      "page_url": "obras/la-verdadera-grandeza-de-saber-soltar-la-leccion-de-cincinato.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_260",
@@ -3337,7 +3711,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "la-batalla-contra-tu-propia-debilidad-demostenes-y-el-oceano",
+      "page_url": "obras/la-batalla-contra-tu-propia-debilidad-demostenes-y-el-oceano.html",
+      "category_slug": "heroes-biografias"
     },
     {
       "id": "short_259",
@@ -3366,7 +3743,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "la-trampa-de-envidiar-la-vida-ajena-la-espada-de-damocles",
+      "page_url": "obras/la-trampa-de-envidiar-la-vida-ajena-la-espada-de-damocles.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_258",
@@ -3395,7 +3775,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-silencio-que-destruye-a-quien-te-provoca",
+      "page_url": "obras/el-silencio-que-destruye-a-quien-te-provoca.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_257",
@@ -3424,7 +3807,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "cadenas-de-carne-voluntad-de-fuego",
+      "page_url": "obras/cadenas-de-carne-voluntad-de-fuego.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_256",
@@ -3453,7 +3839,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "dominar-la-mente-tu-verdadero-poder",
+      "page_url": "obras/dominar-la-mente-tu-verdadero-poder.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_255",
@@ -3482,7 +3871,10 @@
       "social": {
         "tiktok": "",
         "facebook": ""
-      }
+      },
+      "slug": "la-sombra-que-enciende-la-victoria",
+      "page_url": "obras/la-sombra-que-enciende-la-victoria.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_254",
@@ -3511,7 +3903,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-fango-no-puede-ahogar-tu-verdad",
+      "page_url": "obras/el-fango-no-puede-ahogar-tu-verdad.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_253",
@@ -3540,7 +3935,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-fango-no-ahoga-tu-esencia",
+      "page_url": "obras/el-fango-no-ahoga-tu-esencia.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_252",
@@ -3569,7 +3967,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-exilio-que-musonio-convirtio-en-fuente",
+      "page_url": "obras/el-exilio-que-musonio-convirtio-en-fuente.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_251",
@@ -3598,7 +3999,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "perderlo-todo-hallar-un-reino",
+      "page_url": "obras/perderlo-todo-hallar-un-reino.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_250",
@@ -3627,7 +4031,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-amanecer-que-caton-rechazo-en-utica",
+      "page_url": "obras/el-amanecer-que-caton-rechazo-en-utica.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_249",
@@ -3656,7 +4063,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "no-envenenes-tu-alma-en-la-espera-injusta",
+      "page_url": "obras/no-envenenes-tu-alma-en-la-espera-injusta.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_248",
@@ -3685,7 +4095,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "la-carga-que-libera-el-alma",
+      "page_url": "obras/la-carga-que-libera-el-alma.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_247",
@@ -3714,7 +4127,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "como-descansas-si-la-batalla-no-cesa",
+      "page_url": "obras/como-descansas-si-la-batalla-no-cesa.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_246",
@@ -3743,7 +4159,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "tu-descanso-es-acto-de-fe",
+      "page_url": "obras/tu-descanso-es-acto-de-fe.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_245",
@@ -3772,7 +4191,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "tu-integro-ser-unico-trono",
+      "page_url": "obras/tu-integro-ser-unico-trono.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_244",
@@ -3801,7 +4223,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "la-cordura-domina-la-venganza",
+      "page_url": "obras/la-cordura-domina-la-venganza.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_243",
@@ -3830,7 +4255,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "no-dejes-que-la-fortuna-robe-tu-noche",
+      "page_url": "obras/no-dejes-que-la-fortuna-robe-tu-noche.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_242",
@@ -3859,7 +4287,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-decreto-silencioso-de-diogenes-al-emperador",
+      "page_url": "obras/el-decreto-silencioso-de-diogenes-al-emperador.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_241",
@@ -3888,7 +4319,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-proposito-exige-tu-si",
+      "page_url": "obras/el-proposito-exige-tu-si.html",
+      "category_slug": "crecimiento-personal"
     },
     {
       "id": "short_240",
@@ -3917,7 +4351,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-dolor-solo-quema-cadenas",
+      "page_url": "obras/el-dolor-solo-quema-cadenas.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_239",
@@ -3946,7 +4383,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "perder-el-trono-hallar-el-corazon",
+      "page_url": "obras/perder-el-trono-hallar-el-corazon.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_238",
@@ -3975,7 +4415,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "entrega-las-riendas-antes-de-cerrar-los-ojos",
+      "page_url": "obras/entrega-las-riendas-antes-de-cerrar-los-ojos.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_237",
@@ -4004,7 +4447,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "no-traiciones-tu-corazon-ante-el-grito-ajeno",
+      "page_url": "obras/no-traiciones-tu-corazon-ante-el-grito-ajeno.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_233",
@@ -4033,7 +4479,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "la-verdad-que-antonio-hallo-en-el-desierto",
+      "page_url": "obras/la-verdad-que-antonio-hallo-en-el-desierto.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_232",
@@ -4062,7 +4511,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-juramento-de-viktor-frankl-en-el-campo",
+      "page_url": "obras/el-juramento-de-viktor-frankl-en-el-campo.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_231",
@@ -4091,7 +4543,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "por-que-thoreau-escapo-dos-anos-al-bosque",
+      "page_url": "obras/por-que-thoreau-escapo-dos-anos-al-bosque.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_230",
@@ -4120,7 +4575,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "rompe-el-grillete-que-aun-te-encadena",
+      "page_url": "obras/rompe-el-grillete-que-aun-te-encadena.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_229",
@@ -4149,7 +4607,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-retiro-de-elias-en-la-cueva-de-horeb",
+      "page_url": "obras/el-retiro-de-elias-en-la-cueva-de-horeb.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_228",
@@ -4178,7 +4639,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "cuando-la-duda-es-el-rostro-de-la-fe",
+      "page_url": "obras/cuando-la-duda-es-el-rostro-de-la-fe.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_227",
@@ -4207,7 +4671,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "perdonar-es-devolver-tu-libertad",
+      "page_url": "obras/perdonar-es-devolver-tu-libertad.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_226",
@@ -4236,7 +4703,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "donde-muere-el-ruido-nace-el-ser",
+      "page_url": "obras/donde-muere-el-ruido-nace-el-ser.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_225",
@@ -4265,7 +4735,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "deja-de-sostener-el-manana-esta-noche",
+      "page_url": "obras/deja-de-sostener-el-manana-esta-noche.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_224",
@@ -4294,7 +4767,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-hielo-solo-pule-al-hombre-firme",
+      "page_url": "obras/el-hielo-solo-pule-al-hombre-firme.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_223",
@@ -4323,7 +4799,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "despierta-el-proposito-oculto-en-tu-agonia",
+      "page_url": "obras/despierta-el-proposito-oculto-en-tu-agonia.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_222",
@@ -4352,7 +4831,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "tu-calma-es-tu-poder-real",
+      "page_url": "obras/tu-calma-es-tu-poder-real.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_221",
@@ -4381,7 +4863,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "soporta-el-yunque-sin-bajar-la-frente",
+      "page_url": "obras/soporta-el-yunque-sin-bajar-la-frente.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_220",
@@ -4410,7 +4895,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-puerto-donde-zenon-perdio-su-fortuna-y-hallo-el-saber",
+      "page_url": "obras/el-puerto-donde-zenon-perdio-su-fortuna-y-hallo-el-saber.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_219",
@@ -4439,7 +4927,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "que-queda-cuando-el-dolor-te-desnuda",
+      "page_url": "obras/que-queda-cuando-el-dolor-te-desnuda.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_218",
@@ -4468,7 +4959,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "honra-tu-dia-que-nadie-ve-ahi-esta-tu-gesta",
+      "page_url": "obras/honra-tu-dia-que-nadie-ve-ahi-esta-tu-gesta.html",
+      "category_slug": "crecimiento-personal"
     },
     {
       "id": "short_217",
@@ -4497,7 +4991,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "que-cosechas-cuando-dejas-de-forzar-el-destino",
+      "page_url": "obras/que-cosechas-cuando-dejas-de-forzar-el-destino.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_216",
@@ -4526,7 +5023,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "siembra-en-silencio-antes-de-exigir-cosecha",
+      "page_url": "obras/siembra-en-silencio-antes-de-exigir-cosecha.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_215",
@@ -4555,7 +5055,10 @@
       "social": {
         "tiktok": "",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-rostro-derrotado-que-sostuvo-un-imperio",
+      "page_url": "obras/el-rostro-derrotado-que-sostuvo-un-imperio.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_214",
@@ -4584,7 +5087,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-peso-cede-cuando-sueltas-las-manos",
+      "page_url": "obras/el-peso-cede-cuando-sueltas-las-manos.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_213",
@@ -4613,7 +5119,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-nino-en-la-orilla-que-isaac-newton-vio",
+      "page_url": "obras/el-nino-en-la-orilla-que-isaac-newton-vio.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_212",
@@ -4642,7 +5151,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "atraviesa-la-niebla-sin-pedir-un-mapa",
+      "page_url": "obras/atraviesa-la-niebla-sin-pedir-un-mapa.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_211",
@@ -4671,7 +5183,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "por-que-gastas-tu-vida-en-pelear-con-necios",
+      "page_url": "obras/por-que-gastas-tu-vida-en-pelear-con-necios.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_210",
@@ -4700,7 +5215,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "por-que-quieres-sostener-el-cielo-a-solas",
+      "page_url": "obras/por-que-quieres-sostener-el-cielo-a-solas.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_209",
@@ -4729,7 +5247,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "por-que-necesitas-el-ruido-para-existir",
+      "page_url": "obras/por-que-necesitas-el-ruido-para-existir.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_208",
@@ -4758,7 +5279,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "rinde-tu-control-y-apaga-tus-ojos",
+      "page_url": "obras/rinde-tu-control-y-apaga-tus-ojos.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_207",
@@ -4787,7 +5311,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "cuando-crecera-la-semilla-que-nadie-ve",
+      "page_url": "obras/cuando-crecera-la-semilla-que-nadie-ve.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_206",
@@ -4816,7 +5343,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "no-desciendas-al-lodo-del-necio",
+      "page_url": "obras/no-desciendas-al-lodo-del-necio.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_205",
@@ -4845,7 +5375,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-silencio-de-beethoven-en-su-tercera-sinfonia",
+      "page_url": "obras/el-silencio-de-beethoven-en-su-tercera-sinfonia.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_204",
@@ -4874,7 +5407,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-punal-que-afila-quien-te-lastimo",
+      "page_url": "obras/el-punal-que-afila-quien-te-lastimo.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_203",
@@ -4903,7 +5439,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "soporta-el-lodo-sin-ensuciar-tus-manos",
+      "page_url": "obras/soporta-el-lodo-sin-ensuciar-tus-manos.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_202",
@@ -4932,7 +5471,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "la-fe-nace-donde-muere-la-certeza",
+      "page_url": "obras/la-fe-nace-donde-muere-la-certeza.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_201",
@@ -4961,7 +5503,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "la-noche-en-que-pascal-dejo-de-sostener-el-cielo",
+      "page_url": "obras/la-noche-en-que-pascal-dejo-de-sostener-el-cielo.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_200",
@@ -4990,7 +5535,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-arranque-de-cadenas-que-epicteto-eligio",
+      "page_url": "obras/el-arranque-de-cadenas-que-epicteto-eligio.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_199",
@@ -5019,7 +5567,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "por-que-dejas-que-otro-robe-tu-calma",
+      "page_url": "obras/por-que-dejas-que-otro-robe-tu-calma.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_198",
@@ -5048,7 +5599,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-rostro-ajeno-que-debes-desgarrar-hoy",
+      "page_url": "obras/el-rostro-ajeno-que-debes-desgarrar-hoy.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_197",
@@ -5077,7 +5631,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-silencio-de-socrates-ante-el-jurado-de-atenas",
+      "page_url": "obras/el-silencio-de-socrates-ante-el-jurado-de-atenas.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_196",
@@ -5106,7 +5663,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "rompe-el-espejo-y-camina-hacia-el-desierto",
+      "page_url": "obras/rompe-el-espejo-y-camina-hacia-el-desierto.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_195",
@@ -5135,7 +5695,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-silencio-es-la-morada-del-alma",
+      "page_url": "obras/el-silencio-es-la-morada-del-alma.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_194",
@@ -5164,7 +5727,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "que-valen-tus-tesoros-cuando-todo-arde",
+      "page_url": "obras/que-valen-tus-tesoros-cuando-todo-arde.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_193",
@@ -5193,7 +5759,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "la-herida-que-te-da-un-nuevo-rostro",
+      "page_url": "obras/la-herida-que-te-da-un-nuevo-rostro.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_192",
@@ -5222,7 +5791,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-destino-exige-todo-de-ti-hoy",
+      "page_url": "obras/el-destino-exige-todo-de-ti-hoy.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_191",
@@ -5251,7 +5823,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-oro-oculto-en-el-fondo-del-pozo",
+      "page_url": "obras/el-oro-oculto-en-el-fondo-del-pozo.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_190",
@@ -5280,7 +5855,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "cuando-calla-dios-frente-a-tu-dolor",
+      "page_url": "obras/cuando-calla-dios-frente-a-tu-dolor.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_189",
@@ -5309,7 +5887,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "las-tres-brasas-de-pedro-junto-al-mar",
+      "page_url": "obras/las-tres-brasas-de-pedro-junto-al-mar.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_188",
@@ -5338,7 +5919,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "cuando-dejaras-de-cargar-piedras-ajenas",
+      "page_url": "obras/cuando-dejaras-de-cargar-piedras-ajenas.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_187",
@@ -5367,7 +5951,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "por-que-esperas-el-permiso-del-mundo",
+      "page_url": "obras/por-que-esperas-el-permiso-del-mundo.html",
+      "category_slug": "crecimiento-personal"
     },
     {
       "id": "short_186",
@@ -5396,7 +5983,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "por-que-cargas-con-llaves-de-hierro-viejo",
+      "page_url": "obras/por-que-cargas-con-llaves-de-hierro-viejo.html",
+      "category_slug": "reflexiones-profundas"
     },
     {
       "id": "short_185",
@@ -5425,7 +6015,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-precio-de-poseerlo-todo-y-morir-vacio",
+      "page_url": "obras/el-precio-de-poseerlo-todo-y-morir-vacio.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_184",
@@ -5454,7 +6047,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "tu-proposito-espera-mas-alla-del-miedo",
+      "page_url": "obras/tu-proposito-espera-mas-alla-del-miedo.html",
+      "category_slug": "crecimiento-personal"
     },
     {
       "id": "short_183",
@@ -5482,7 +6078,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-hielo-que-rompio-el-barco-de-shackleton",
+      "page_url": "obras/el-hielo-que-rompio-el-barco-de-shackleton.html",
+      "category_slug": "crecimiento-personal"
     },
     {
       "id": "short_182",
@@ -5511,7 +6110,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-perdon-rompe-tu-propia-prision",
+      "page_url": "obras/el-perdon-rompe-tu-propia-prision.html",
+      "category_slug": "reflexiones-profundas"
     },
     {
       "id": "short_181",
@@ -5540,7 +6142,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-grito-de-agustin-en-las-confesiones-de-milan",
+      "page_url": "obras/el-grito-de-agustin-en-las-confesiones-de-milan.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_180",
@@ -5569,7 +6174,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "apaga-el-movil-y-rompe-el-espejo-de-tus-redes",
+      "page_url": "obras/apaga-el-movil-y-rompe-el-espejo-de-tus-redes.html",
+      "category_slug": "reflexiones-profundas"
     },
     {
       "id": "short_179",
@@ -5598,7 +6206,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "por-que-dudas-de-tu-propio-llamado",
+      "page_url": "obras/por-que-dudas-de-tu-propio-llamado.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_178",
@@ -5627,7 +6238,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "la-riqueza-absoluta-de-quedarse-sin-nada",
+      "page_url": "obras/la-riqueza-absoluta-de-quedarse-sin-nada.html",
+      "category_slug": "reflexiones-profundas"
     },
     {
       "id": "short_177",
@@ -5656,7 +6270,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "la-piedra-que-confucio-aparto-en-el-silencio",
+      "page_url": "obras/la-piedra-que-confucio-aparto-en-el-silencio.html",
+      "category_slug": "crecimiento-personal"
     },
     {
       "id": "short_176",
@@ -5684,7 +6301,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-oceano-inmenso-de-los-ninos-que-dudan",
+      "page_url": "obras/el-oceano-inmenso-de-los-ninos-que-dudan.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_175",
@@ -5713,7 +6333,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-cuaderno-de-carga-de-marie-curie-en-paris",
+      "page_url": "obras/el-cuaderno-de-carga-de-marie-curie-en-paris.html",
+      "category_slug": "crecimiento-personal"
     },
     {
       "id": "short_174",
@@ -5742,7 +6365,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "que-esperas-perder-para-volver-a-vivir",
+      "page_url": "obras/que-esperas-perder-para-volver-a-vivir.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_173",
@@ -5771,7 +6397,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "la-fe-rota-que-sostiene-el-alma",
+      "page_url": "obras/la-fe-rota-que-sostiene-el-alma.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_167",
@@ -5800,7 +6429,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "cuando-cruzas-el-dintel-de-tu-propio-destino",
+      "page_url": "obras/cuando-cruzas-el-dintel-de-tu-propio-destino.html",
+      "category_slug": "crecimiento-personal"
     },
     {
       "id": "short_166",
@@ -5829,7 +6461,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-juicio-a-galileo-frente-a-los-sabios",
+      "page_url": "obras/el-juicio-a-galileo-frente-a-los-sabios.html",
+      "category_slug": "reflexiones-profundas"
     },
     {
       "id": "short_165",
@@ -5858,7 +6493,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "estar-solo-con-la-verdad-es-ganar",
+      "page_url": "obras/estar-solo-con-la-verdad-es-ganar.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_164",
@@ -5887,7 +6525,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "la-condena-de-pascal-frente-al-ruido-de-paris",
+      "page_url": "obras/la-condena-de-pascal-frente-al-ruido-de-paris.html",
+      "category_slug": "reflexiones-profundas"
     },
     {
       "id": "short_163",
@@ -5916,7 +6557,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "musashi-en-la-cueva-de-reigando",
+      "page_url": "obras/musashi-en-la-cueva-de-reigando.html",
+      "category_slug": "reflexiones-profundas"
     },
     {
       "id": "short_162",
@@ -5945,7 +6589,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "suelta-el-timon-y-desafia-el-abismo",
+      "page_url": "obras/suelta-el-timon-y-desafia-el-abismo.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_161",
@@ -5974,7 +6621,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "preferir-la-conciencia-ante-el-aplauso",
+      "page_url": "obras/preferir-la-conciencia-ante-el-aplauso.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_160",
@@ -6003,7 +6653,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "las-manos-abiertas-del-conquistador",
+      "page_url": "obras/las-manos-abiertas-del-conquistador.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_159",
@@ -6032,7 +6685,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-dolor-pule-el-acero-del-hombre",
+      "page_url": "obras/el-dolor-pule-el-acero-del-hombre.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_158",
@@ -6061,7 +6717,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "suelta-el-oro-y-abraza-tu-libertad",
+      "page_url": "obras/suelta-el-oro-y-abraza-tu-libertad.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_157",
@@ -6090,7 +6749,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "cruza-el-desierto-con-tu-duda-al-hombro",
+      "page_url": "obras/cruza-el-desierto-con-tu-duda-al-hombro.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_156",
@@ -6119,7 +6781,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "rompe-el-grillete-de-tu-propia-amargura",
+      "page_url": "obras/rompe-el-grillete-de-tu-propia-amargura.html",
+      "category_slug": "reflexiones-profundas"
     },
     {
       "id": "short_155",
@@ -6148,7 +6813,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-perdon-que-desmond-tutu-exigio-en-sudafrica",
+      "page_url": "obras/el-perdon-que-desmond-tutu-exigio-en-sudafrica.html",
+      "category_slug": "reflexiones-profundas"
     },
     {
       "id": "short_154",
@@ -6176,7 +6844,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "la-leccion-oculta-de-rabindranath-tagore",
+      "page_url": "obras/la-leccion-oculta-de-rabindranath-tagore.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_153",
@@ -6205,7 +6876,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "prefieres-la-multitud-o-tu-propia-alma",
+      "page_url": "obras/prefieres-la-multitud-o-tu-propia-alma.html",
+      "category_slug": "reflexiones-profundas"
     },
     {
       "id": "short_152",
@@ -6234,7 +6908,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-retiro-al-desierto-de-antonio-de-egipto",
+      "page_url": "obras/el-retiro-al-desierto-de-antonio-de-egipto.html",
+      "category_slug": "reflexiones-profundas"
     },
     {
       "id": "short_151",
@@ -6263,7 +6940,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "prefieres-el-aplauso-falso-o-tu-libertad",
+      "page_url": "obras/prefieres-el-aplauso-falso-o-tu-libertad.html",
+      "category_slug": "reflexiones-profundas"
     },
     {
       "id": "short_150",
@@ -6292,7 +6972,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "nadie-llega-tarde-a-su-propio-destino",
+      "page_url": "obras/nadie-llega-tarde-a-su-propio-destino.html",
+      "category_slug": "crecimiento-personal"
     },
     {
       "id": "short_149",
@@ -6321,7 +7004,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "morir-rico-con-las-manos-vacias",
+      "page_url": "obras/morir-rico-con-las-manos-vacias.html",
+      "category_slug": "reflexiones-profundas"
     },
     {
       "id": "short_148",
@@ -6350,7 +7036,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "cuando-zenon-perdio-el-barco-y-hallo-la-est",
+      "page_url": "obras/cuando-zenon-perdio-el-barco-y-hallo-la-est.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_147",
@@ -6379,7 +7068,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-precio-noble-de-estar-a-solas-con-la-verdad",
+      "page_url": "obras/el-precio-noble-de-estar-a-solas-con-la-verdad.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_146",
@@ -6408,7 +7100,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "la-cueva-antes-de-la-corona",
+      "page_url": "obras/la-cueva-antes-de-la-corona.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_145",
@@ -6437,7 +7132,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "caminar-sobre-el-caos-sin-mirar-las-olas",
+      "page_url": "obras/caminar-sobre-el-caos-sin-mirar-las-olas.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_144",
@@ -6466,7 +7164,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "la-ilusion-de-poseerlo-todo",
+      "page_url": "obras/la-ilusion-de-poseerlo-todo.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_143",
@@ -6495,7 +7196,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-secreto-de-la-calma-en-el-infierno",
+      "page_url": "obras/el-secreto-de-la-calma-en-el-infierno.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_142",
@@ -6524,7 +7228,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-gigante-es-tu-puerta",
+      "page_url": "obras/el-gigante-es-tu-puerta.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_141",
@@ -6553,7 +7260,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "por-que-la-tormenta-no-puede-hundir-tu-barca",
+      "page_url": "obras/por-que-la-tormenta-no-puede-hundir-tu-barca.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_140",
@@ -6582,7 +7292,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "la-verdad-que-nadie-quiere-oir-pero-todos-necesitan",
+      "page_url": "obras/la-verdad-que-nadie-quiere-oir-pero-todos-necesitan.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_139",
@@ -6611,7 +7324,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "tu-prision-de-hoy-es-el-trono-de-manana",
+      "page_url": "obras/tu-prision-de-hoy-es-el-trono-de-manana.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_138",
@@ -6640,7 +7356,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "avanzar-aunque-la-mente-diga-que-no-hay-salida",
+      "page_url": "obras/avanzar-aunque-la-mente-diga-que-no-hay-salida.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_137",
@@ -6669,7 +7388,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-poder-de-quien-elige-el-honor-antes-que-la-venganza",
+      "page_url": "obras/el-poder-de-quien-elige-el-honor-antes-que-la-venganza.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_136",
@@ -6698,7 +7420,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "la-voz-que-silencia-a-los-falsos-profetas",
+      "page_url": "obras/la-voz-que-silencia-a-los-falsos-profetas.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_135",
@@ -6727,7 +7452,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "aprender-a-florecer-en-suelo-pedregoso",
+      "page_url": "obras/aprender-a-florecer-en-suelo-pedregoso.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_134",
@@ -6756,7 +7484,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "dominar-el-fuego-antes-de-que-te-queme",
+      "page_url": "obras/dominar-el-fuego-antes-de-que-te-queme.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_133",
@@ -6785,7 +7516,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-secreto-del-arquero-que-nunca-falla",
+      "page_url": "obras/el-secreto-del-arquero-que-nunca-falla.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_132",
@@ -6814,7 +7548,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "la-fuerza-de-quien-no-negocia-con-el-miedo",
+      "page_url": "obras/la-fuerza-de-quien-no-negocia-con-el-miedo.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_131",
@@ -6843,7 +7580,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "la-paz-que-sobrepasa-todo-entendimiento",
+      "page_url": "obras/la-paz-que-sobrepasa-todo-entendimiento.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_130",
@@ -6872,7 +7612,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-gigante-que-cae-por-la-palabra-correcta",
+      "page_url": "obras/el-gigante-que-cae-por-la-palabra-correcta.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_129",
@@ -6901,7 +7644,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-poder-invisible-de-tu-oracion-secreta",
+      "page_url": "obras/el-poder-invisible-de-tu-oracion-secreta.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_128",
@@ -6930,7 +7676,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "la-gracia-que-rompe-tus-deudas-del-pasado",
+      "page_url": "obras/la-gracia-que-rompe-tus-deudas-del-pasado.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_127",
@@ -6959,7 +7708,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-altar-que-se-levanta-en-el-silencio",
+      "page_url": "obras/el-altar-que-se-levanta-en-el-silencio.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_126",
@@ -6988,7 +7740,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "caminar-recto-cuando-la-tierra-tiembla",
+      "page_url": "obras/caminar-recto-cuando-la-tierra-tiembla.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_125",
@@ -7017,7 +7772,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-valle-donde-florece-la-esperanza",
+      "page_url": "obras/el-valle-donde-florece-la-esperanza.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_124",
@@ -7046,7 +7804,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "la-fuerza-de-reinar-en-tus-propios-deseos",
+      "page_url": "obras/la-fuerza-de-reinar-en-tus-propios-deseos.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_123",
@@ -7075,7 +7836,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "la-armadura-que-ningun-ataque-atraviesa",
+      "page_url": "obras/la-armadura-que-ningun-ataque-atraviesa.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_122",
@@ -7104,7 +7868,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-precio-oculto-de-tu-valentia",
+      "page_url": "obras/el-precio-oculto-de-tu-valentia.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_121",
@@ -7133,7 +7900,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-arte-de-no-mirar-hacia-atras",
+      "page_url": "obras/el-arte-de-no-mirar-hacia-atras.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_120",
@@ -7162,7 +7932,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "romper-el-molde-de-la-costumbre",
+      "page_url": "obras/romper-el-molde-de-la-costumbre.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_119",
@@ -7191,7 +7964,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "la-paciencia-ferrea-de-quien-sabe-esperar",
+      "page_url": "obras/la-paciencia-ferrea-de-quien-sabe-esperar.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_118",
@@ -7220,7 +7996,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "la-calma-en-medio-de-la-tempestad",
+      "page_url": "obras/la-calma-en-medio-de-la-tempestad.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_117",
@@ -7249,7 +8028,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-fuego-que-no-consume-tu-proposito",
+      "page_url": "obras/el-fuego-que-no-consume-tu-proposito.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_116",
@@ -7278,7 +8060,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "pide-la-sabiduria-antes-que-la-corona",
+      "page_url": "obras/pide-la-sabiduria-antes-que-la-corona.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_115",
@@ -7307,7 +8092,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "la-fuerza-de-no-doblarte-ante-la-masa",
+      "page_url": "obras/la-fuerza-de-no-doblarte-ante-la-masa.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_114",
@@ -7336,7 +8124,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-silencio-que-cierra-la-boca-a-los-leones",
+      "page_url": "obras/el-silencio-que-cierra-la-boca-a-los-leones.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_113",
@@ -7365,7 +8156,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "construir-con-una-mano-y-pelear-con-la-otra",
+      "page_url": "obras/construir-con-una-mano-y-pelear-con-la-otra.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_112",
@@ -7394,7 +8188,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "sembrar-en-la-tierra-de-tu-cautiverio",
+      "page_url": "obras/sembrar-en-la-tierra-de-tu-cautiverio.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_111",
@@ -7423,7 +8220,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "tu-milagro-empieza-con-lo-que-tienes",
+      "page_url": "obras/tu-milagro-empieza-con-lo-que-tienes.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_110",
@@ -7452,7 +8252,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "la-sencillez-de-una-vida-recta",
+      "page_url": "obras/la-sencillez-de-una-vida-recta.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_109",
@@ -7481,7 +8284,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "abandona-el-papel-de-victima-hoy",
+      "page_url": "obras/abandona-el-papel-de-victima-hoy.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_108",
@@ -7510,7 +8316,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "resiliencia-imperturbable-ante-el-caos",
+      "page_url": "obras/resiliencia-imperturbable-ante-el-caos.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_107",
@@ -7539,7 +8348,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "la-audacia-de-avanzar-sin-garantias",
+      "page_url": "obras/la-audacia-de-avanzar-sin-garantias.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_106",
@@ -7568,7 +8380,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "la-fuerza-suprema-de-no-envenenarte",
+      "page_url": "obras/la-fuerza-suprema-de-no-envenenarte.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_105",
@@ -7597,7 +8412,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-arte-de-escuchar-en-un-mundo-sordo",
+      "page_url": "obras/el-arte-de-escuchar-en-un-mundo-sordo.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_104",
@@ -7626,7 +8444,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "la-paz-del-amor-fati-en-la-crisis",
+      "page_url": "obras/la-paz-del-amor-fati-en-la-crisis.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_103",
@@ -7655,7 +8476,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "la-gracia-que-borra-tu-pasado",
+      "page_url": "obras/la-gracia-que-borra-tu-pasado.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_102",
@@ -7684,7 +8508,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "extender-tu-problema-en-silencio",
+      "page_url": "obras/extender-tu-problema-en-silencio.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_101",
@@ -7713,7 +8540,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "la-paciencia-que-derriba-muros",
+      "page_url": "obras/la-paciencia-que-derriba-muros.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_100",
@@ -7742,7 +8572,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "la-libertad-que-ninguna-celda-toca",
+      "page_url": "obras/la-libertad-que-ninguna-celda-toca.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_99",
@@ -7771,7 +8604,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "la-audacia-de-asumir-tu-rol",
+      "page_url": "obras/la-audacia-de-asumir-tu-rol.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_98",
@@ -7800,7 +8636,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "la-dignidad-que-no-se-rinde",
+      "page_url": "obras/la-dignidad-que-no-se-rinde.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_97",
@@ -7829,7 +8668,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-poder-de-reducir-tus-recursos",
+      "page_url": "obras/el-poder-de-reducir-tus-recursos.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_96",
@@ -7858,7 +8700,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-escenario-de-tu-luz",
+      "page_url": "obras/el-escenario-de-tu-luz.html",
+      "category_slug": "crecimiento-personal"
     },
     {
       "id": "short_95",
@@ -7887,7 +8732,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "nuestros-ojos-en-ti",
+      "page_url": "obras/nuestros-ojos-en-ti.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_94",
@@ -7916,7 +8764,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "la-sombra-del-rencor",
+      "page_url": "obras/la-sombra-del-rencor.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_93",
@@ -7945,7 +8796,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "la-trampa-del-ruido",
+      "page_url": "obras/la-trampa-del-ruido.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_92",
@@ -7974,7 +8828,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "la-juventud-del-alma",
+      "page_url": "obras/la-juventud-del-alma.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_91",
@@ -8003,7 +8860,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-descanso-del-profeta",
+      "page_url": "obras/el-descanso-del-profeta.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_90",
@@ -8032,7 +8892,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "la-audacia-del-manto",
+      "page_url": "obras/la-audacia-del-manto.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_89",
@@ -8061,7 +8924,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-secreto-del-foso",
+      "page_url": "obras/el-secreto-del-foso.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_88",
@@ -8090,7 +8956,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "la-espada-y-la-paleta",
+      "page_url": "obras/la-espada-y-la-paleta.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_87",
@@ -8119,7 +8988,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-secreto-de-la-cicatriz",
+      "page_url": "obras/el-secreto-de-la-cicatriz.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_86",
@@ -8148,7 +9020,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-salto-hacia-lo-desconocido",
+      "page_url": "obras/el-salto-hacia-lo-desconocido.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_85",
@@ -8177,7 +9052,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-poder-de-dejarse-sostener",
+      "page_url": "obras/el-poder-de-dejarse-sostener.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_84",
@@ -8206,7 +9084,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-escenario-de-tu-luz-s84",
+      "page_url": "obras/el-escenario-de-tu-luz-s84.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_83",
@@ -8235,7 +9116,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "la-estrategia-de-levantar-tus-ojos",
+      "page_url": "obras/la-estrategia-de-levantar-tus-ojos.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_82",
@@ -8264,7 +9148,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-error-de-exigir-tener-razon",
+      "page_url": "obras/el-error-de-exigir-tener-razon.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_81",
@@ -8293,7 +9180,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "la-trampa-de-la-hiperactividad",
+      "page_url": "obras/la-trampa-de-la-hiperactividad.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_80",
@@ -8322,7 +9212,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "la-juventud-eterna-del-alma",
+      "page_url": "obras/la-juventud-eterna-del-alma.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_79",
@@ -8351,7 +9244,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-poder-de-tocar-el-manto",
+      "page_url": "obras/el-poder-de-tocar-el-manto.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_78",
@@ -8380,7 +9276,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "la-lealtad-que-empieza-de-cero",
+      "page_url": "obras/la-lealtad-que-empieza-de-cero.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_77",
@@ -8409,7 +9308,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "la-cicatriz-que-te-da-fuerza",
+      "page_url": "obras/la-cicatriz-que-te-da-fuerza.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_76",
@@ -8438,7 +9340,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "la-amistad-que-desafia-todo",
+      "page_url": "obras/la-amistad-que-desafia-todo.html",
+      "category_slug": "reflexiones-profundas"
     },
     {
       "id": "short_75",
@@ -8467,7 +9372,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-amor-que-no-pregunta",
+      "page_url": "obras/el-amor-que-no-pregunta.html",
+      "category_slug": "reflexiones-profundas"
     },
     {
       "id": "short_74",
@@ -8496,7 +9404,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-clamor-silencioso-de-tu-alma",
+      "page_url": "obras/el-clamor-silencioso-de-tu-alma.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_73",
@@ -8525,7 +9436,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "paciencia-que-derriba-muros",
+      "page_url": "obras/paciencia-que-derriba-muros.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_72",
@@ -8554,7 +9468,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "despues-de-la-caida-el-perdon",
+      "page_url": "obras/despues-de-la-caida-el-perdon.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_71",
@@ -8583,7 +9500,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "persiste-hasta-que-te-vean",
+      "page_url": "obras/persiste-hasta-que-te-vean.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_70",
@@ -8612,7 +9532,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "la-gracia-que-rompe-moldes",
+      "page_url": "obras/la-gracia-que-rompe-moldes.html",
+      "category_slug": "reflexiones-profundas"
     },
     {
       "id": "short_69",
@@ -8641,7 +9564,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-perdon-que-rompe-cadenas",
+      "page_url": "obras/el-perdon-que-rompe-cadenas.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_68",
@@ -8670,7 +9596,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "tu-ultimo-acto-de-fe",
+      "page_url": "obras/tu-ultimo-acto-de-fe.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_67",
@@ -8699,7 +9628,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "la-humildad-que-transforma-vidas",
+      "page_url": "obras/la-humildad-que-transforma-vidas.html",
+      "category_slug": "reflexiones-profundas"
     },
     {
       "id": "short_66",
@@ -8728,7 +9660,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "rendicion-total-el-verdadero-poder",
+      "page_url": "obras/rendicion-total-el-verdadero-poder.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_65",
@@ -8757,7 +9692,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "calma-en-el-naufragio-total",
+      "page_url": "obras/calma-en-el-naufragio-total.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_64",
@@ -8786,7 +9724,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "alegria-inquebrantable-en-la-crisis",
+      "page_url": "obras/alegria-inquebrantable-en-la-crisis.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_63",
@@ -8815,7 +9756,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "tu-duda-no-detiene-tu-llamado",
+      "page_url": "obras/tu-duda-no-detiene-tu-llamado.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_62",
@@ -8844,7 +9788,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "vida-donde-solo-hay-muerte",
+      "page_url": "obras/vida-donde-solo-hay-muerte.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_61",
@@ -8873,7 +9820,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "no-mires-las-olas-en-la-tormenta",
+      "page_url": "obras/no-mires-las-olas-en-la-tormenta.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_60",
@@ -8902,7 +9852,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "la-trampa-del-control-salomon-y-alejandro",
+      "page_url": "obras/la-trampa-del-control-salomon-y-alejandro.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_59",
@@ -8931,7 +9884,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-silencio-tras-la-batalla",
+      "page_url": "obras/el-silencio-tras-la-batalla.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_58",
@@ -8960,7 +9916,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-gigante-que-revela-tu-proposito",
+      "page_url": "obras/el-gigante-que-revela-tu-proposito.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_57",
@@ -8989,7 +9948,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "cantar-en-cadenas-el-secreto",
+      "page_url": "obras/cantar-en-cadenas-el-secreto.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_56",
@@ -9018,7 +9980,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-poder-del-silencio-divino",
+      "page_url": "obras/el-poder-del-silencio-divino.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_55",
@@ -9047,7 +10012,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-gigante-que-revela-tu-proposito-s55",
+      "page_url": "obras/el-gigante-que-revela-tu-proposito-s55.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_54",
@@ -9076,7 +10044,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-secreto-del-rey-el-poder-de-rendir-el-control",
+      "page_url": "obras/el-secreto-del-rey-el-poder-de-rendir-el-control.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_53",
@@ -9105,7 +10076,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-coraje-de-dejarlo-todo",
+      "page_url": "obras/el-coraje-de-dejarlo-todo.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_52",
@@ -9134,7 +10108,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-oro-probado-en-el-fuego",
+      "page_url": "obras/el-oro-probado-en-el-fuego.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_51",
@@ -9163,7 +10140,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@me",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-abismo-de-huir-y-el-retorno-a-casa",
+      "page_url": "obras/el-abismo-de-huir-y-el-retorno-a-casa.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_50",
@@ -9192,7 +10172,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "construir-bajo-ataque-el-secreto-de-nehemias",
+      "page_url": "obras/construir-bajo-ataque-el-secreto-de-nehemias.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_49",
@@ -9221,7 +10204,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "para-esta-hora-has-llegado",
+      "page_url": "obras/para-esta-hora-has-llegado.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_48",
@@ -9250,7 +10236,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "menos-es-mas-el-secreto-de-la-reduccion",
+      "page_url": "obras/menos-es-mas-el-secreto-de-la-reduccion.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_47",
@@ -9279,7 +10268,10 @@
       "social": {
         "tiktok": "https://www.tiktok.com/@leidylaura4783",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "cuando-no-hay-salida",
+      "page_url": "obras/cuando-no-hay-salida.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_46",
@@ -9308,7 +10300,10 @@
       "social": {
         "tiktok": "",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-poder-secreto-de-tu-debilidad",
+      "page_url": "obras/el-poder-secreto-de-tu-debilidad.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_45",
@@ -9337,7 +10332,10 @@
       "social": {
         "tiktok": "",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-fuego-que-no-puede-quemarte",
+      "page_url": "obras/el-fuego-que-no-puede-quemarte.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_44",
@@ -9366,7 +10364,10 @@
       "social": {
         "tiktok": "",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-pozo-que-te-alza-al-trono",
+      "page_url": "obras/el-pozo-que-te-alza-al-trono.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_43",
@@ -9395,7 +10396,10 @@
       "social": {
         "tiktok": "",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "la-cueva-antes-de-tu-corona",
+      "page_url": "obras/la-cueva-antes-de-tu-corona.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_42",
@@ -9424,7 +10428,10 @@
       "social": {
         "tiktok": "",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-secreto-para-caminar-sobre-la-tormenta",
+      "page_url": "obras/el-secreto-para-caminar-sobre-la-tormenta.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_41",
@@ -9453,7 +10460,10 @@
       "social": {
         "tiktok": "",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "la-trampa-de-querer-controlarlo-todo",
+      "page_url": "obras/la-trampa-de-querer-controlarlo-todo.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_40",
@@ -9480,7 +10490,10 @@
       "social": {
         "tiktok": "",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-silbo-apacible-tras-la-batalla",
+      "page_url": "obras/el-silbo-apacible-tras-la-batalla.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_39",
@@ -9509,7 +10522,10 @@
       "social": {
         "tiktok": "",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-secreto-detras-de-tu-mayor-gigante",
+      "page_url": "obras/el-secreto-detras-de-tu-mayor-gigante.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_38",
@@ -9538,7 +10554,10 @@
       "social": {
         "tiktok": "",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "la-estrategia-de-rendirse-ante-el-abismo",
+      "page_url": "obras/la-estrategia-de-rendirse-ante-el-abismo.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_37",
@@ -9565,7 +10584,10 @@
       "social": {
         "tiktok": "",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-salto-hacia-lo-desconocido-s37",
+      "page_url": "obras/el-salto-hacia-lo-desconocido-s37.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_35",
@@ -9594,7 +10616,10 @@
       "social": {
         "tiktok": "",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "huyes-de-tu-destino-el-secreto-del-abismo",
+      "page_url": "obras/huyes-de-tu-destino-el-secreto-del-abismo.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_34",
@@ -9620,7 +10645,10 @@
       "social": {
         "tiktok": "",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-secreto-de-la-calma",
+      "page_url": "obras/el-secreto-de-la-calma.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_33",
@@ -9649,7 +10677,10 @@
       "social": {
         "tiktok": "",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "y-si-tu-peor-crisis-fuera-tu-mayor-proposito",
+      "page_url": "obras/y-si-tu-peor-crisis-fuera-tu-mayor-proposito.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_32",
@@ -9678,7 +10709,10 @@
       "social": {
         "tiktok": "",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-secreto-de-la-reduccion-por-que-menos-es-mas",
+      "page_url": "obras/el-secreto-de-la-reduccion-por-que-menos-es-mas.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_31",
@@ -9707,7 +10741,10 @@
       "social": {
         "tiktok": "",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "cuando-no-hay-salida-el-secreto-del-mar-rojo",
+      "page_url": "obras/cuando-no-hay-salida-el-secreto-del-mar-rojo.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_25",
@@ -9736,7 +10773,10 @@
       "social": {
         "tiktok": "",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-secreto-del-rey-que-lo-tuvo-todo",
+      "page_url": "obras/el-secreto-del-rey-que-lo-tuvo-todo.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_24",
@@ -9765,7 +10805,10 @@
       "social": {
         "tiktok": "",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "cuando-los-gigantes-caen-y-el-alma-pide-silencio",
+      "page_url": "obras/cuando-los-gigantes-caen-y-el-alma-pide-silencio.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_23",
@@ -9794,7 +10837,10 @@
       "social": {
         "tiktok": "",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-secreto-escondido-detras-de-tus-gigantes",
+      "page_url": "obras/el-secreto-escondido-detras-de-tus-gigantes.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_22",
@@ -9823,7 +10869,10 @@
       "social": {
         "tiktok": "",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-secreto-del-que-se-canso-de-ser-fuerte",
+      "page_url": "obras/el-secreto-del-que-se-canso-de-ser-fuerte.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_21",
@@ -9852,7 +10901,10 @@
       "social": {
         "tiktok": "",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-secreto-de-la-fe-que-no-se-quema",
+      "page_url": "obras/el-secreto-de-la-fe-que-no-se-quema.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_20",
@@ -9881,7 +10933,10 @@
       "social": {
         "tiktok": "",
         "facebook": ""
-      }
+      },
+      "slug": "el-secreto-de-la-prision-del-dolor-al-proposito",
+      "page_url": "obras/el-secreto-de-la-prision-del-dolor-al-proposito.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_19",
@@ -9910,7 +10965,10 @@
       "social": {
         "tiktok": "",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "la-cueva-antes-de-la-corona-s19",
+      "page_url": "obras/la-cueva-antes-de-la-corona-s19.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_18",
@@ -9939,7 +10997,10 @@
       "social": {
         "tiktok": "",
         "facebook": "https://www.facebook.com/1245809785290441/reels/"
-      }
+      },
+      "slug": "el-secreto-para-caminar-sobre-tu-tormenta",
+      "page_url": "obras/el-secreto-para-caminar-sobre-tu-tormenta.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_17",
@@ -9968,7 +11029,10 @@
       "social": {
         "tiktok": "",
         "facebook": ""
-      }
+      },
+      "slug": "lo-que-el-hombre-mas-rico-del-mundo-descubrio-al-final",
+      "page_url": "obras/lo-que-el-hombre-mas-rico-del-mundo-descubrio-al-final.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_16",
@@ -9997,7 +11061,10 @@
       "social": {
         "tiktok": "",
         "facebook": ""
-      }
+      },
+      "slug": "el-secreto-del-silencio-por-que-tu-cansancio-sanara",
+      "page_url": "obras/el-secreto-del-silencio-por-que-tu-cansancio-sanara.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_15",
@@ -10026,7 +11093,10 @@
       "social": {
         "tiktok": "",
         "facebook": ""
-      }
+      },
+      "slug": "el-gigante-que-revela-tu-destino",
+      "page_url": "obras/el-gigante-que-revela-tu-destino.html",
+      "category_slug": "estoicismo-templanza"
     },
     {
       "id": "short_13",
@@ -10054,7 +11124,10 @@
       "social": {
         "tiktok": "",
         "facebook": ""
-      }
+      },
+      "slug": "la-fuerza-en-la-forja-en-lo-invisible",
+      "page_url": "obras/la-fuerza-en-la-forja-en-lo-invisible.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_12",
@@ -10082,7 +11155,10 @@
       "social": {
         "tiktok": "",
         "facebook": ""
-      }
+      },
+      "slug": "la-trampa-del-aplauso-humano",
+      "page_url": "obras/la-trampa-del-aplauso-humano.html",
+      "category_slug": "crecimiento-personal"
     },
     {
       "id": "short_8",
@@ -10110,7 +11186,10 @@
       "social": {
         "tiktok": "",
         "facebook": ""
-      }
+      },
+      "slug": "tu-fe-activa-sana-7-verdades-biblicas-para-hoy",
+      "page_url": "obras/tu-fe-activa-sana-7-verdades-biblicas-para-hoy.html",
+      "category_slug": "sabiduria-historica-fe"
     },
     {
       "id": "short_7",
@@ -10138,7 +11217,10 @@
       "social": {
         "tiktok": "",
         "facebook": ""
-      }
+      },
+      "slug": "paz-en-el-silencio-de-dios-la-forja-de-tu-espiritu",
+      "page_url": "obras/paz-en-el-silencio-de-dios-la-forja-de-tu-espiritu.html",
+      "category_slug": "reflexiones-profundas"
     },
     {
       "id": "long_10",
@@ -10157,11 +11239,17 @@
       "tags": [
         "documental",
         "filosofia",
-        "historia"
+        "historia",
+        "sabiduria y trascendencia"
       ],
       "published": true,
       "created_at": "2026-10-19",
-      "social": {}
+      "personaje_historico": "Moisés en el Desierto de Madián",
+      "dilema_filosofico": "Cuarenta Años de Silencio y el Desmantelamiento del Ego: De Príncipe de Egipto a Pastor en Horeb",
+      "social": {},
+      "slug": "moises-el-desierto-de-madian-y-los-40-anos-que-forjaron-a-un",
+      "page_url": "obras/moises-el-desierto-de-madian-y-los-40-anos-que-forjaron-a-un.html",
+      "category_slug": "documentales-16-9"
     },
     {
       "id": "long_9",
@@ -10180,11 +11268,17 @@
       "tags": [
         "documental",
         "filosofia",
-        "historia"
+        "historia",
+        "sabiduria y trascendencia"
       ],
       "published": true,
       "created_at": "2026-10-18",
-      "social": {}
+      "personaje_historico": "Séneca el Joven",
+      "dilema_filosofico": "La Serenidad ante la Sentencia de Muerte de Nerón",
+      "social": {},
+      "slug": "seneca-la-quietud-del-alma-frente-a-la-muerte-de-neron",
+      "page_url": "obras/seneca-la-quietud-del-alma-frente-a-la-muerte-de-neron.html",
+      "category_slug": "documentales-16-9"
     },
     {
       "id": "long_8",
@@ -10203,11 +11297,17 @@
       "tags": [
         "documental",
         "filosofia",
-        "historia"
+        "historia",
+        "sabiduria y trascendencia"
       ],
       "published": true,
       "created_at": "2026-10-17",
-      "social": {}
+      "personaje_historico": "Balduino IV",
+      "dilema_filosofico": "Gobernar y Vencer Cuando Tu Cuerpo se Cae a Pedazos",
+      "social": {},
+      "slug": "el-rey-leproso-la-inquebrantable-voluntad-de-balduino-iv-de",
+      "page_url": "obras/el-rey-leproso-la-inquebrantable-voluntad-de-balduino-iv-de.html",
+      "category_slug": "documentales-16-9"
     },
     {
       "id": "long_7",
@@ -10226,11 +11326,17 @@
       "tags": [
         "documental",
         "filosofia",
-        "historia"
+        "historia",
+        "sabiduria y trascendencia"
       ],
       "published": true,
       "created_at": "2026-10-16",
-      "social": {}
+      "personaje_historico": "Marco Aurelio",
+      "dilema_filosofico": "Documental Viral de Alto Rendimiento",
+      "social": {},
+      "slug": "documental-viral-de-alto-rendimiento",
+      "page_url": "obras/documental-viral-de-alto-rendimiento.html",
+      "category_slug": "documentales-16-9"
     },
     {
       "id": "long_6",
@@ -10249,11 +11355,17 @@
       "tags": [
         "documental",
         "filosofia",
-        "historia"
+        "historia",
+        "sabiduria y trascendencia"
       ],
       "published": true,
       "created_at": "2026-10-14",
-      "social": {}
+      "personaje_historico": "Lot",
+      "dilema_filosofico": "La Compromiso Silencioso del Justo",
+      "social": {},
+      "slug": "sodoma-el-precio-oculto-de-la-abundancia-y-el-silencio",
+      "page_url": "obras/sodoma-el-precio-oculto-de-la-abundancia-y-el-silencio.html",
+      "category_slug": "documentales-16-9"
     },
     {
       "id": "long_5",
@@ -10272,11 +11384,17 @@
       "tags": [
         "documental",
         "filosofia",
-        "historia"
+        "historia",
+        "sabiduria y trascendencia"
       ],
       "published": true,
       "created_at": "2026-10-14",
-      "social": {}
+      "personaje_historico": "Marco Aurelio",
+      "dilema_filosofico": "El Poder Silencioso del Desapego",
+      "social": {},
+      "slug": "el-secreto-estoico-para-manifestar-sin-lucha-libera-tu-deseo-y",
+      "page_url": "obras/el-secreto-estoico-para-manifestar-sin-lucha-libera-tu-deseo-y.html",
+      "category_slug": "documentales-16-9"
     },
     {
       "id": "long_4",
@@ -10295,11 +11413,17 @@
       "tags": [
         "documental",
         "filosofia",
-        "historia"
+        "historia",
+        "sabiduria y trascendencia"
       ],
       "published": true,
       "created_at": "2026-10-12",
-      "social": {}
+      "personaje_historico": "Marco Aurelio",
+      "dilema_filosofico": "La paradoja del esfuerzo: ¿Luchar sin fin o fluir con sabiduría?",
+      "social": {},
+      "slug": "el-secreto-estoico-desapego-flujo-y-la-magia-de-la-manifestacion",
+      "page_url": "obras/el-secreto-estoico-desapego-flujo-y-la-magia-de-la-manifestacion.html",
+      "category_slug": "documentales-16-9"
     },
     {
       "id": "long_3",
@@ -10318,11 +11442,17 @@
       "tags": [
         "documental",
         "filosofia",
-        "historia"
+        "historia",
+        "sabiduria y trascendencia"
       ],
       "published": false,
       "created_at": "2026-10-10",
-      "social": {}
+      "personaje_historico": "Marco Aurelio",
+      "dilema_filosofico": "El Deber Silencioso ante la Traición de Avidio Casio y la Peste Antonina",
+      "social": {},
+      "slug": "marco-aurelio-el-deber-silencioso-ante-la-traicion-y-la-peste",
+      "page_url": "obras/marco-aurelio-el-deber-silencioso-ante-la-traicion-y-la-peste.html",
+      "category_slug": "documentales-16-9"
     }
   ]
 }

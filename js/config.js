@@ -16,14 +16,18 @@ window.SITE_CONFIG = {
     // Google Search Console (Coloca el código de verificación html o meta tag si lo tienes)
     gscVerificationCode: "", 
 
+    // URL Canónica Base del Portal
+    siteBaseUrl: "https://alexandermg1997.github.io/sabiduria-y-fortaleza",
+
     // Enlaces Oficiales a Redes y Comunidades
     youtubeChannelUrl: "https://www.youtube.com/@sabiduriaytrascendencia",
     youtubeSubscribeUrl: "https://www.youtube.com/@sabiduriaytrascendencia?sub_confirmation=1",
+    instagramUrl: "https://www.instagram.com/sabiduriaytrascendencia/",
     tiktokUrl: "https://www.tiktok.com/@leidylaura4783",
     threadsUrl: "https://www.threads.net/@sabiduriaytrascendencia",
     whatsappChannelUrl: "https://whatsapp.com/channel/0029Vb1nXYZ", // Enlace de canal WhatsApp
-    telegramUrl: "https://t.me/sabiduriayfortaleza", // Enlace de Telegram
-    facebookUrl: "https://facebook.com",
+    telegramUrl: "https://t.me/sabiduriaytrascendencia", // Enlace de Telegram
+    facebookUrl: "https://www.facebook.com/1245809785290441/reels/",
     xUrl: "https://x.com",
     pinterestUrl: "https://pinterest.com",
 

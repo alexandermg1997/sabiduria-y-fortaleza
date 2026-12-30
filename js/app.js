@@ -64,6 +64,20 @@ document.addEventListener("DOMContentLoaded", function () {
         `;
     }
 
+    // Leer parámetros iniciales de URL (?q= y ?cat=) para soporte de SearchAction SEO
+    try {
+        const params = new URLSearchParams(window.location.search);
+        const initialQ = (params.get("q") || "").trim();
+        const initialCat = (params.get("cat") || "").trim();
+        if (initialQ) {
+            currentSearch = initialQ;
+            if (searchInput) searchInput.value = initialQ;
+        }
+        if (initialCat) {
+            currentFilter = initialCat.startsWith("cat:") || initialCat.startsWith("format_") ? initialCat : `cat:${initialCat}`;
+        }
+    } catch (_) {}
+
     // Cargar catálogo JSON
     fetch("data/videos.json?t=" + Date.now(), { cache: "no-store" })
         .then(res => {
@@ -77,6 +91,7 @@ document.addEventListener("DOMContentLoaded", function () {
             }
             setupHeroFeatured(allVideos);
             renderFilterChips(data.metadata ? data.metadata.categories : []);
+            syncSearchUI();
             applyFiltersAndRender();
         })
         .catch(err => {
@@ -285,17 +300,20 @@ document.addEventListener("DOMContentLoaded", function () {
                             ${v.category || 'Sabiduría Universal'}
                         </span>
                         <h4 class="text-sm sm:text-base font-bold text-white mb-2 leading-snug line-clamp-2 group-hover:text-gold-300 transition-colors">
-                            ${(v.title || '').replace(/\s*#Shorts\b/i, '')}
+                            ${v.page_url ? `<a href="${v.page_url}" class="hover:text-gold-300 transition-colors">${(v.title || '').replace(/\s*#Shorts\b/i, '')}</a>` : (v.title || '').replace(/\s*#Shorts\b/i, '')}
                         </h4>
                     </div>
-                    <div class="pt-3 mt-2 border-t border-white/5 flex items-center justify-between text-xs">
+                    <div class="pt-3 mt-2 border-t border-white/5 flex items-center justify-between text-xs gap-2">
                         <span class="text-slate-500 font-mono-num">${v.created_at || ''}</span>
-                        <a href="${v.youtube_url}" target="_blank" rel="noopener noreferrer" 
-                           onclick="window.Analytics && window.Analytics.trackYouTubeClick('${v.youtube_id}', '${safeTitle}', '${v.format}')"
-                           class="text-gold-300 font-semibold hover:text-gold-400 flex items-center gap-1">
-                            <span>YouTube</span>
-                            <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M19 19H5V5h7V3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z"/></svg>
-                        </a>
+                        <div class="flex items-center gap-3">
+                            ${v.page_url ? `<a href="${v.page_url}" class="text-slate-300 hover:text-gold-300 font-medium transition-colors">Ficha</a>` : ''}
+                            <a href="${v.youtube_url}" target="_blank" rel="noopener noreferrer" 
+                               onclick="window.Analytics && window.Analytics.trackYouTubeClick('${v.youtube_id}', '${safeTitle}', '${v.format}')"
+                               class="text-gold-300 font-semibold hover:text-gold-400 flex items-center gap-1">
+                                <span>YouTube</span>
+                                <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M19 19H5V5h7V3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z"/></svg>
+                            </a>
+                        </div>
                     </div>
                 </div>
             </article>
