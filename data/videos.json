@@ -2,7 +2,7 @@
   "metadata": {
     "channel_name": "Sabiduría y Trascendencia",
     "slogan": "Forjando el Carácter a Través de la Historia y la Filosofía",
-    "total_videos": 360,
+    "total_videos": 361,
     "published_count": 359,
     "categories": [
       "Crecimiento Personal",
@@ -12,9 +12,41 @@
       "Reflexiones Profundas",
       "Sabiduría Histórica & Fe"
     ],
-    "last_updated": "2026-12-31 14:11:24 UTC"
+    "last_updated": "2026-12-31 17:07:59 UTC"
   },
   "videos": [
+    {
+      "id": "short_377",
+      "db_id": 377,
+      "type": "short",
+      "format": "9:16",
+      "title": "Nicolás de Mira: La Historia Real de la Generosidad Que Se Oculta en la Noche #Shorts",
+      "description": "Una mirada histórica y sobria sobre el origen del anonimato en la caridad a través de la figura de Nicolás de Mira, centrada en el gesto de entregar sin esperar reconocimiento ni gratitud.",
+      "youtube_id": "",
+      "youtube_url": "https://www.youtube.com",
+      "embed_url": "",
+      "thumbnail_url": "assets/banner.jpg",
+      "duration_seconds": 103.8,
+      "duration_formatted": "1:43",
+      "category": "Héroes & Biografías",
+      "tags": [
+        "historia",
+        "sabiduria",
+        "nicolasdemira",
+        "trascendencia",
+        "filantropia",
+        "legado"
+      ],
+      "published": false,
+      "created_at": "2026-12-31",
+      "social": {
+        "tiktok": "",
+        "facebook": ""
+      },
+      "slug": "nicolas-de-mira-la-historia-real-de-la-generosidad-que-se-oculta",
+      "page_url": "obras/nicolas-de-mira-la-historia-real-de-la-generosidad-que-se-oculta.html",
+      "category_slug": "heroes-biografias"
+    },
     {
       "id": "short_376",
       "db_id": 376,
