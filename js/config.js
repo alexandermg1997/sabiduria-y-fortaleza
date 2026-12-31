@@ -17,7 +17,7 @@ window.SITE_CONFIG = {
     gscVerificationCode: "", 
 
     // URL Canónica Base del Portal
-    siteBaseUrl: "https://alexandermg1997.github.io/sabiduria-y-fortaleza",
+    siteBaseUrl: "https://sabiduria-y-trascendencia.web.app",
 
     // Enlaces Oficiales a Redes y Comunidades
     youtubeChannelUrl: "https://www.youtube.com/@sabiduriaytrascendencia",
