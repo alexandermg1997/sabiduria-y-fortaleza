@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://alexandermg1997.github.io/sabiduria-y-fortaleza/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
@@ -38,9 +38,15 @@
   </url>
   <url>
     <loc>https://alexandermg1997.github.io/sabiduria-y-fortaleza/categorias/sabiduria-historica-fe.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://alexandermg1997.github.io/sabiduria-y-fortaleza/obras/jose-de-nazaret-el-hombre-justo-que-eligio-proteger-en-silencio.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://alexandermg1997.github.io/sabiduria-y-fortaleza/obras/simeon-y-ana-esperaron-toda-una-vida-para-sostener-la-promesa-un.html</loc>
