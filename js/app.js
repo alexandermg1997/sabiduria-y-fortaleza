@@ -436,4 +436,56 @@ document.addEventListener("DOMContentLoaded", function () {
             if (window.Analytics) window.Analytics.trackSubscribeClick("header_navbar");
         });
     }
+
+    // Formulario opcional de Reflexiones Semanales (API REST ligera de Firebase Firestore, 0 KB de SDK)
+    const nlForm = document.getElementById("newsletter-form");
+    const nlEmail = document.getElementById("newsletter-email");
+    const nlBtn = document.getElementById("newsletter-submit-btn");
+    const nlStatus = document.getElementById("newsletter-status");
+    if (nlForm && nlEmail && nlBtn && nlStatus) {
+        nlForm.addEventListener("submit", async function (e) {
+            e.preventDefault();
+            const email = (nlEmail.value || "").trim().toLowerCase();
+            if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) {
+                nlStatus.textContent = "Por favor escribe un correo electrónico válido.";
+                nlStatus.className = "text-xs text-rose-400 mt-2";
+                return;
+            }
+            nlBtn.disabled = true;
+            nlBtn.textContent = "Guardando...";
+            nlStatus.className = "text-xs text-slate-400 mt-2";
+            nlStatus.textContent = "Registrando tu correo...";
+            try {
+                const endpoint = "https://firestore.googleapis.com/v1/projects/sabiduria-y-trascendencia/databases/(default)/documents/subscribers";
+                const resp = await fetch(endpoint, {
+                    method: "POST",
+                    headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify({
+                        fields: {
+                            email: { stringValue: email },
+                            source: { stringValue: "portal_libro_maestro" },
+                            created_at: { stringValue: new Date().toISOString() },
+                            page: { stringValue: window.location.pathname || "/" }
+                        }
+                    })
+                });
+                if (resp.ok) {
+                    nlEmail.value = "";
+                    nlStatus.textContent = "✦ ¡Listo! Te hemos sumado a las reflexiones semanales de Sabiduría y Trascendencia.";
+                    nlStatus.className = "text-xs text-emerald-400 mt-2";
+                    if (typeof window.gtag === "function") {
+                        window.gtag("event", "generate_lead", { event_category: "Newsletter", event_label: "portal_libro_maestro" });
+                    }
+                } else {
+                    throw new Error("HTTP " + resp.status);
+                }
+            } catch (err) {
+                nlStatus.textContent = "No pudimos registrar tu correo en este momento. Intenta de nuevo en unos minutos.";
+                nlStatus.className = "text-xs text-amber-400 mt-2";
+            } finally {
+                nlBtn.disabled = false;
+                nlBtn.textContent = "Recibir Reflexiones";
+            }
+        });
+    }
 });
